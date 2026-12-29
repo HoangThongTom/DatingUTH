@@ -1,50 +1,401 @@
-# DatingUTH
+<div align="center">
 
-> Cùng trường, cùng tần số, biết đâu cùng tương lai.
+# 💗 DatingUTH
 
-**Your campus. Your connection.**
+### Your campus. Your connection.
 
-DatingUTH là dự án sinh viên độc lập hướng đến nền tảng hẹn hò và kết nối cộng đồng sinh viên Trường Đại học Giao thông vận tải TP.HCM (UTH), kết hợp hệ thống gợi ý và bản đồ minh họa tương tác **UTH Campus World**.
+*Cùng trường, cùng tần số, biết đâu cùng tương lai.*
 
-> **Trạng thái:** Product Research & Planning — chưa có ứng dụng chạy được. DatingUTH không phải sản phẩm chính thức của UTH, không hàm ý được trường tài trợ hay phê duyệt.
+![Status: Planning](https://img.shields.io/badge/Status-Research%20%26%20Planning-DB2777?style=for-the-badge)
+![Plan: V1.2](https://img.shields.io/badge/Master%20Plan-V1.2-7C3AED?style=for-the-badge)
+![Platform: Web](https://img.shields.io/badge/Platform-Web%20First-2563EB?style=for-the-badge)
+![Project: Independent](https://img.shields.io/badge/Project-Independent-0F766E?style=for-the-badge)
 
-## Concept
+**Student Dating Platform · Recommendation System · Animated Campus World**
 
-- Đăng nhập bằng email `@ut.edu.vn`, dự kiến xác thực bằng OTP.
-- Sinh viên tự nhập hồ sơ, sở thích, ảnh và cơ sở học tập.
-- Không truy cập cơ sở dữ liệu, cổng sinh viên hay danh sách sinh viên của trường.
-- Khám phá hồ sơ, Like/Pass, ghép đôi hai chiều và nhắn tin sau khi match.
-- Recommendation System dựa trên sở thích và tiêu chí kết nối.
-- UTH Campus World: từng cơ sở được minh họa riêng theo kiến trúc thực tế, có animation và tương tác khám phá.
-- Quyền riêng tư, chặn, báo cáo, unmatch và xóa tài khoản ngay từ MVP.
+[Giới thiệu](#-giới-thiệu) · [Tính năng](#-tính-năng) · [Campus World](#-uth-campus-world) · [AI Matching](#-recommendation-system) · [Roadmap](#-roadmap) · [Tài liệu](#-tài-liệu)
 
-## Documentation
+</div>
 
-| Tài liệu | Nội dung |
+> [!IMPORTANT]
+> DatingUTH đang trong giai đoạn nghiên cứu và lập kế hoạch, chưa có ứng dụng hoạt động hoặc bản triển khai công khai. Đây là dự án sinh viên độc lập, không phải sản phẩm chính thức của Trường Đại học Giao thông vận tải TP.HCM (UTH). Các tính năng, công nghệ và mốc thời gian dưới đây là định hướng phát triển, không phải tính năng đã hoàn thành.
+
+---
+
+## 💡 Giới thiệu
+
+DatingUTH là dự án xây dựng nền tảng hẹn hò và kết nối dành cho cộng đồng sinh viên UTH, lấy cảm hứng từ ý tưởng dating nội bộ trường đại học. Thay vì chỉ hiển thị hồ sơ ngẫu nhiên, dự án hướng đến trải nghiệm khám phá theo sở thích, mục tiêu kết nối và cơ sở học tập.
+
+Điểm nhấn của sản phẩm là **UTH Campus World** — bản đồ tương tác với các cơ sở được tái hiện bằng hình minh họa kiến trúc riêng, mang cảm giác khám phá một thế giới thu nhỏ.
+
+### Mục tiêu
+
+- Xây dựng môi trường kết nối với quyền truy cập giới hạn bằng email trường.
+- Đưa Recommendation System vào một bài toán có người dùng thực tế.
+- Tạo trải nghiệm khám phá cơ sở học tập bằng hình vẽ và animation.
+- Tôn trọng quyền tự quyết, quyền riêng tư và an toàn của người dùng.
+- Phát triển sản phẩm từ nghiên cứu, thiết kế, kỹ thuật đến kiểm thử và vận hành.
+
+### Nguyên tắc dữ liệu
+
+| Hạng mục | Định hướng |
 |---|---|
-| [Project Master Plan](docs/planning/MASTER_PLAN.md) | Phạm vi, yêu cầu, kiến trúc đề xuất, AI, bảo mật và roadmap |
-| [UTH Campus World — AI Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Prompt nghiên cứu kiến trúc, art direction và quy trình sản xuất asset |
+| Đăng nhập | Email thuộc đúng domain `@ut.edu.vn`, dự kiến xác thực OTP |
+| Hồ sơ | Sinh viên tự nhập và tự quản lý |
+| Dữ liệu nhà trường | Không truy cập database, cổng sinh viên hoặc danh sách sinh viên |
+| Nguồn dữ liệu AI | Hồ sơ tự khai và phản hồi tương tác được phép sử dụng |
+| Vị trí | Chỉ cơ sở học tập tự chọn; không theo dõi GPS |
+| Độ tuổi | MVP hẹn hò đề xuất 18+; cơ chế bảo đảm độ tuổi chưa chốt |
+| Phạm vi | Web mobile-first trước, ứng dụng native sau |
 
-## Technology stack (proposed)
+Xác thực email chỉ chứng minh quyền kiểm soát hộp thư, không tự chứng minh danh tính, tuổi hay tình trạng sinh viên hiện tại.
 
-Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · Supabase · NumPy · scikit-learn · SVG/WebP · GSAP
+---
 
-Stack chưa được khóa; ưu tiên web mobile-first và thử nghiệm quy mô nhỏ trước khi mở rộng.
+## ✨ Tính năng
 
-## Development status
+| Module | Mô tả | Phiên bản dự kiến |
+|---|---|---|
+| Authentication | Đăng nhập email UTH, OTP, quản lý phiên | V1 |
+| Eligibility & Consent | Kiểm tra điều kiện tuổi, điều khoản và đồng ý xử lý dữ liệu | V1 |
+| Personal Profile | Tên hiển thị, ảnh, bio, ngành, sở thích | V1 |
+| Preferences | Tiêu chí tìm kiếm, mục tiêu kết nối, quyền hiển thị | V1 |
+| Discovery | Khám phá hồ sơ phù hợp, Like / Pass | V1 |
+| Mutual Matching | Ghép đôi khi cả hai đồng ý | V1 |
+| Real-time Chat | Nhắn tin sau khi match | V1 |
+| UTH Campus World | Bản đồ minh họa động, chọn và khám phá cơ sở | V1 |
+| Recommendation | Xếp hạng hồ sơ đủ điều kiện bằng thuật toán gợi ý | V1 |
+| Privacy & Safety | Ẩn hồ sơ, unmatch, block, report, xóa tài khoản | V1 |
+| Administration | Kiểm duyệt, xử lý báo cáo, quản trị quyền truy cập | V1 |
+| Secret Crush / AI Icebreaker | Crush bí mật và gợi ý mở đầu trò chuyện | V2 |
+| Friendship / Study Mode | Tìm bạn bè, bạn học và đồng đội; cần đánh giá an toàn riêng | V2 |
+| Campus Events / Seasonal Themes | Sự kiện và chủ đề bản đồ theo mùa | V3 |
+| Native Mobile | Android / iOS | V4 |
 
-- [x] Initial concept and core data constraints
-- [x] Draft master plan
-- [x] Campus World concept and research brief
-- [ ] Validate campus locations, architectural references and email OTP
-- [ ] Confirm age eligibility, privacy and branding policies
-- [ ] Approve art direction and product requirements
-- [ ] Finalize architecture, database and APIs
-- [ ] Implement and test MVP
-- [ ] Closed beta and launch readiness review
+### User journey
 
-## Privacy & safety
+```mermaid
+flowchart TD
+    A["Truy cập DatingUTH"] --> B["Nhập email @ut.edu.vn"]
+    B --> C{"Xác thực OTP"}
+    C -->|Không hợp lệ| B
+    C -->|Thành công| D{"Đủ điều kiện độ tuổi?"}
+    D -->|Không| X["Không mở chế độ hẹn hò"]
+    D -->|Có| E["Đồng ý điều khoản và quyền riêng tư"]
+    E --> F["Tự tạo hồ sơ và sở thích"]
+    F --> G["Chọn tiêu chí và cơ sở học tập"]
+    G --> H["Discovery / Campus World"]
+    H --> I{"Hai bên cùng Like?"}
+    I -->|Chưa| H
+    I -->|Có| J["Mutual Match"]
+    J --> K["Real-time Chat"]
+    K --> L["Unmatch / Block / Report khi cần"]
+```
 
-Email trường chỉ xác nhận quyền kiểm soát hộp thư, không tự chứng minh tuổi hay tình trạng sinh viên hiện tại. MVP dự kiến dành cho người từ 18 tuổi, nhưng cơ chế kiểm tra tuổi chưa chốt. Không theo dõi GPS, không hiển thị vị trí thực của sinh viên. Chỉ sử dụng dữ liệu giả lập trong repository; không commit dữ liệu cá nhân, tin nhắn, ảnh hồ sơ hay bí mật hệ thống.
+### Hồ sơ cá nhân
 
-Chưa có license phần mềm hoặc quyền sử dụng thương hiệu/ảnh được xác nhận. Không coi tài liệu này là giấy phép sử dụng tài sản bên thứ ba.
+| Nhóm | Dữ liệu dự kiến |
+|---|---|
+| Xác thực riêng tư | Email, trạng thái xác thực, ngày sinh |
+| Hồ sơ hiển thị | Tên hiển thị, tuổi tính từ ngày sinh, ảnh |
+| Tự chọn | Bio, ngành, khoa, khóa, giới tính, tính cách, MBTI, cơ sở |
+| Sở thích | Âm nhạc, phim, thể thao, công nghệ, học tập, du lịch |
+| Tiêu chí riêng tư | Khoảng tuổi phù hợp, mục tiêu kết nối, ưu tiên cơ sở |
+
+Không yêu cầu mật khẩu email trường, MSSV công khai, lịch học, địa chỉ nhà hoặc tọa độ GPS của sinh viên. Thu thập tối thiểu và cho phép ẩn các trường tùy chọn.
+
+---
+
+## 🏫 UTH Campus World
+
+### Concept
+
+Mỗi cơ sở UTH được thiết kế thành một mô hình kiến trúc minh họa độc lập, có đặc điểm nhận diện dựa trên hình ảnh thật. Các mô hình cùng sử dụng một Art Direction thống nhất về góc camera, tỷ lệ, đường nét, bảng màu và ánh sáng.
+
+Phong cách đề xuất: **Cozy Isometric Anime World (2.5D)** — chưa được phê duyệt.
+
+| Cơ sở cần nghiên cứu | Địa chỉ tham khảo |
+|---|---|
+| Võ Oanh | 02 Võ Oanh |
+| An Khánh | 10 đường số 12, An Khánh |
+| Tô Ký | 70 Tô Ký |
+| Đào Trí | 33 Đào Trí |
+| Vũng Tàu | 17 đường 3 tháng 2 |
+| Trung tâm GDQP và GD đại cương | Bình An, Đồng Nai |
+
+Danh sách trên là đầu mối nghiên cứu, chưa phải danh sách chính thức đã xác minh. Tên, địa chỉ, tình trạng hoạt động, tọa độ và kiến trúc phải được đối chiếu nguồn UTH trước khi sản xuất asset.
+
+### Interactive experience
+
+```mermaid
+flowchart LR
+    A["Campus World"] --> B["Chọn cơ sở minh họa"]
+    B --> C["Highlight và Camera Zoom"]
+    C --> D["Campus Information Card"]
+    D --> E["Explore Campus"]
+    E --> F["Hồ sơ đã bật khám phá theo cơ sở"]
+```
+
+| Thành phần | Thiết kế dự kiến |
+|---|---|
+| Architecture | Cổng, tòa nhà chính, giảng đường có căn cứ ảnh thật |
+| Environment | Cây xanh, đường đi, cảnh quan phù hợp |
+| Ambient animation | Mây trôi, lá bay, cây đung đưa, trái tim |
+| Interaction | Pan, zoom, hover, select, camera transition |
+| Optional expansion | Day/Night Cycle, Valentine, Tết, Giáng sinh |
+| Real Map | Chế độ địa lý bổ sung nếu cần chỉ đường |
+
+Các nhân vật chuyển động chỉ để trang trí; không biểu diễn sinh viên thật. Nếu bố cục không đúng tỷ lệ địa lý, phải ghi rõ là bản đồ minh họa. Không hiển thị người đang có mặt tại cơ sở, khoảng cách giữa các cá nhân hoặc vị trí trực tiếp.
+
+### Asset production workflow
+
+Research → Architectural Reference Boards → Art Direction → Design System → Campus Assets → Animation → Interactive Prototype → Optimization.
+
+Ưu tiên PNG/WebP trong suốt, SVG khi có vector thật và layer animation độc lập. Chỉ tạo asset chính thức sau khi xác minh tham chiếu, quyền sử dụng và duyệt phong cách.
+
+**Hiện chưa có ảnh hoặc asset kiến trúc chính thức.** Xem [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) để tiếp tục nghiên cứu.
+
+---
+
+## 🧠 Recommendation System
+
+### Mục tiêu
+
+Gợi ý những hồ sơ đủ điều kiện có sở thích và tiêu chí kết nối phù hợp với nhau. Phiên bản đầu sử dụng thuật toán nhẹ, giải thích được và không đòi hỏi dataset sinh viên có sẵn.
+
+```mermaid
+flowchart TD
+    A["User-generated Profiles"] --> B["Eligibility Filtering"]
+    B --> C["Preprocessing & Feature Encoding"]
+    C --> D["Content-based Similarity"]
+    D --> E["Weighted Scoring & Ranking"]
+    E --> F["Top-K Recommendations"]
+    F --> G["Like / Pass / Match Feedback"]
+    G -.-> H["Evaluation & Weight Tuning"]
+    H -.-> E
+```
+
+Bộ lọc kiểm tra độ tuổi, xác thực, khả năng hiển thị hồ sơ, tiêu chí hai chiều và block trước khi tính điểm.
+
+### Công thức thử nghiệm
+
+$$
+S = 0.30I + 0.20P + 0.20G + 0.10L + 0.10A + 0.10C
+$$
+
+| Ký hiệu | Đặc trưng | Trọng số thử nghiệm |
+|---|---|---:|
+| I | Sở thích | 30% |
+| P | Tính cách tự mô tả | 20% |
+| G | Mục tiêu kết nối | 20% |
+| L | Phong cách sống | 10% |
+| A | Hoạt động yêu thích | 10% |
+| C | Ưu tiên cơ sở học tập | 10% |
+
+Trọng số chưa được kiểm chứng. Chuẩn hóa lại khi thiếu dữ liệu hoặc không ưu tiên cơ sở, tránh tính trùng đặc trưng. Điểm số không đại diện cho xác suất yêu nhau thành công.
+
+| Giai đoạn | Phương pháp |
+|---|---|
+| Baseline | Rule-based filtering |
+| MVP | Weighted scoring, content-based filtering, cosine similarity |
+| Growth | Collaborative filtering khi đủ phản hồi phù hợp |
+| Advanced | Hybrid recommendation, embeddings tùy nhu cầu và sự đồng ý |
+
+### Dataset & evaluation
+
+- Development: hồ sơ giả lập và test cases, không dùng dữ liệu sinh viên thật.
+- Alpha/Beta: hồ sơ tự nguyện cung cấp và tương tác được phép sử dụng.
+- Evaluation: coverage, diversity, latency, mutual match rate; Precision@K, Recall@K, NDCG@K khi có nhãn phản hồi phù hợp.
+- Không mặc định sử dụng tin nhắn riêng tư để huấn luyện AI hoặc suy đoán đặc điểm cá nhân nhạy cảm.
+
+---
+
+## 🛠️ Technology stack
+
+<div align="center">
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</div>
+
+| Layer | Công nghệ đề xuất |
+|---|---|
+| Frontend | Next.js, TypeScript, Tailwind CSS, shadcn/ui |
+| Motion & Campus rendering | SVG, WebP, CSS, GSAP / Motion |
+| Backend | Python, FastAPI modular monolith |
+| Database & Auth | PostgreSQL, Supabase Auth, RLS |
+| Messaging & Storage | Supabase Realtime, private Storage |
+| Data Science | NumPy, Pandas, scikit-learn |
+| Testing | Pytest, Playwright |
+| Infrastructure | Docker, GitHub Actions |
+| Hosting | Vercel, Google Cloud Run (đề xuất) |
+| Observability | Sentry với lọc dữ liệu cá nhân |
+| Mobile (sau MVP) | React Native, Expo |
+
+Stack chưa chốt. Ưu tiên giảm độ phức tạp, chi phí và tải trên điện thoại; chưa cần microservices hoặc 3D engine.
+
+## 🏗️ System architecture
+
+```mermaid
+flowchart TD
+    U["Web / Mobile Browser"] --> FE["Next.js Frontend"]
+    FE --> AUTH["Supabase Auth"]
+    FE --> API["FastAPI REST API"]
+    FE --> RT["Supabase Realtime"]
+    API --> ML["Recommendation Module"]
+    API --> DB[("PostgreSQL + RLS")]
+    ML --> DB
+    RT --> DB
+    API --> ST["Private Object Storage"]
+    AUTH --> EM["OTP Email Provider"]
+    ADM["Restricted Admin Dashboard"] --> API
+```
+
+Sơ đồ logic đề xuất, không phải hệ thống đã triển khai. API và RLS kiểm tra quyền truy cập; không đưa khóa quản trị vào client.
+
+### Database overview
+
+| Domain | Bảng dự kiến |
+|---|---|
+| Identity | profiles, email/age eligibility metadata, privacy_consents |
+| Profile | photos, interests, user_interests, preferences |
+| Campus | campuses, user_campuses |
+| Matching | likes, passes, matches |
+| Chat | conversations, conversation_members, messages |
+| Safety | blocks, reports, moderation_actions, audit_logs |
+| System | notifications, recommendations (nếu cần) |
+
+Quan hệ campus nhiều-nhiều hỗ trợ sinh viên học ở nhiều cơ sở. Match duy nhất cho mỗi cặp người dùng; chat yêu cầu match còn hiệu lực và không có block.
+
+---
+
+## 🔐 Privacy & safety
+
+> [!WARNING]
+> Không triển khai công khai khi chưa kiểm tra khả năng xác thực email, phương án bảo đảm độ tuổi, quy định dữ liệu cá nhân, quyền sử dụng thương hiệu và năng lực kiểm duyệt.
+
+- Xác thực OTP có thời hạn và giới hạn yêu cầu; kiểm tra domain phía server.
+- HTTPS, quản lý phiên, kiểm soát quyền API và RLS.
+- Ảnh lưu ở private bucket; URL giới hạn thời gian, loại bỏ EXIF.
+- Không công khai email, ngày sinh đầy đủ, MSSV hay GPS.
+- Chỉ mở chat sau mutual match; thu hồi quyền chat khi unmatch/block.
+- Cho phép báo cáo, chặn, ẩn hồ sơ và yêu cầu xóa dữ liệu.
+- Admin có MFA, quyền tối thiểu và audit logs; không tự do đọc tin nhắn.
+- Không tiết lộ cơ sở đã ẩn thông qua bộ lọc hoặc thống kê.
+- Không commit secrets, hồ sơ thật, ảnh cá nhân hoặc tin nhắn vào GitHub.
+
+Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành cho người từ 18 tuổi; nếu mở rộng chế độ kết bạn/học tập cho người chưa thành niên, cần tách nhóm tuổi và đánh giá an toàn riêng trước khi triển khai.
+
+---
+
+## 📅 Roadmap
+
+| Phase | Tuần dự kiến | Deliverables | Trạng thái |
+|---|---|---|---|
+| 01 · Research | 1 | Khảo sát nhu cầu, DatingVNU, ảnh cơ sở, OTP feasibility | Tiếp theo |
+| 02 · Planning | 2 | PRD, user stories, age/privacy policy | Bản nháp |
+| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Chưa bắt đầu |
+| 04 · System Design | 4 | ERD, API, security architecture | Chưa bắt đầu |
+| 05 · Core Development | 5–7 | Auth, profile, discovery, match, chat | Chưa bắt đầu |
+| 06 · AI & Campus | 8–9 | Recommendation baseline, Campus World integration | Chưa bắt đầu |
+| 07 · Security & Testing | 10–11 | Moderation, kiểm thử và closed alpha | Chưa bắt đầu |
+| 08 · Release | 12+ | Closed beta, release candidate khi đủ điều kiện | Chưa bắt đầu |
+
+12 tuần chỉ là ước tính lập kế hoạch; bảo mật phải được thiết kế xuyên suốt, không đợi đến cuối dự án.
+
+### Progress checklist
+
+- [x] Khởi tạo repository
+- [x] Concept và yêu cầu nguồn dữ liệu
+- [x] Master Plan V1.2
+- [x] Campus World research brief
+- [ ] Xác minh ảnh, địa chỉ và kiến trúc các cơ sở
+- [ ] Khảo sát nhu cầu và kiểm tra OTP
+- [ ] Chốt phạm vi MVP, độ tuổi, quyền riêng tư
+- [ ] Duyệt Art Direction và UI/UX
+- [ ] Hoàn thiện asset minh họa
+- [ ] Chốt stack, ERD và API
+- [ ] Phát triển source code và AI baseline
+- [ ] Kiểm thử an toàn, alpha và beta
+- [ ] Đánh giá điều kiện public launch
+
+---
+
+## 📂 Repository structure
+
+**Hiện tại:**
+
+```text
+DatingUTH-/
+├── README.md
+└── docs/
+    ├── planning/
+    │   └── MASTER_PLAN.md
+    └── design/
+        └── CAMPUS_WORLD_RESEARCH_PROMPT.md
+```
+
+**Dự kiến khi triển khai:**
+
+```text
+DatingUTH-/
+├── frontend/          # Web app and UI
+├── backend/           # API, matching and moderation
+├── ai-engine/         # Research, evaluation, synthetic datasets
+├── database/          # Migrations and access policies
+├── infrastructure/    # Docker and deployment
+├── docs/              # Planning, architecture, design and security
+└── .github/workflows/ # CI/CD
+```
+
+Các thư mục source code ở sơ đồ thứ hai chưa được tạo.
+
+## 🚀 Getting started
+
+Hiện repository chỉ chứa tài liệu. Để đọc và nghiên cứu:
+
+```bash
+git clone https://github.com/HoangThongTom/DatingUTH-.git
+cd DatingUTH-
+```
+
+Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có package manifest, môi trường backend hoặc lệnh chạy ứng dụng. Hướng dẫn cài đặt sẽ bổ sung khi source code tồn tại.
+
+## 📚 Tài liệu
+
+| Document | Description |
+|---|---|
+| [Project Master Plan V1.2](docs/planning/MASTER_PLAN.md) | Tổng quan sản phẩm, yêu cầu, AI, kiến trúc, bảo mật và roadmap |
+| [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Quy trình nghiên cứu kiến trúc, art direction, asset và animation |
+
+## 🤝 Contributions
+
+Đề xuất tính năng, nguồn ảnh kiến trúc có quyền sử dụng và góp ý kỹ thuật có thể gửi qua GitHub Issues nếu được bật. Không gửi dữ liệu cá nhân, ảnh hồ sơ, tin nhắn hoặc thông tin đăng nhập. Thay đổi phạm vi sản phẩm, art direction hay kiến trúc cần được thống nhất trước khi triển khai.
+
+## 👨‍💻 Author
+
+**HoangThongTom** — [GitHub Profile](https://github.com/HoangThongTom)
+
+Personal project · Data Science & Artificial Intelligence
+
+## 📄 License & disclaimer
+
+Chưa chọn giấy phép phần mềm. Repository công khai không đồng nghĩa với việc cấp quyền sử dụng lại nội dung. Hình ảnh, tên và nhận diện UTH thuộc các chủ thể có quyền tương ứng; cần xác minh quyền sử dụng trước khi công bố asset hoặc sản phẩm. Không có tuyên bố hợp tác hay tài trợ chính thức từ UTH.
+
+---
+
+<div align="center">
+
+**DatingUTH — Your campus. Your connection. ♡**
+
+*Built around meaningful connections, thoughtful design and responsible technology.*
+
+</div>
