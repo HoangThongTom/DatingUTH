@@ -114,16 +114,30 @@ Mỗi cơ sở UTH được thiết kế thành một mô hình kiến trúc min
 
 Phong cách đề xuất: **Cozy Isometric Anime World (2.5D)** — chưa được phê duyệt.
 
-| Cơ sở cần nghiên cứu | Địa chỉ tham khảo |
+| Cơ sở trong phạm vi nghiên cứu | Địa chỉ tham khảo |
 |---|---|
 | Võ Oanh | 02 Võ Oanh |
 | An Khánh | 10 đường số 12, An Khánh |
 | Tô Ký | 70 Tô Ký |
 | Đào Trí | 33 Đào Trí |
 | Vũng Tàu | 17 đường 3 tháng 2 |
-| Trung tâm GDQP và GD đại cương | Bình An, Đồng Nai |
+| Đồng Nai (cơ sở thực hành) | Bình An, Đồng Nai |
 
-Danh sách trên là đầu mối nghiên cứu, chưa phải danh sách chính thức đã xác minh. Tên, địa chỉ, tình trạng hoạt động, tọa độ và kiến trúc phải được đối chiếu nguồn UTH trước khi sản xuất asset.
+Sáu địa điểm đã có Reference Board theo báo cáo nghiên cứu ngày 29/12/2026. Danh tính tổ chức Đồng Nai, địa chỉ 17/17A Vũng Tàu và một số hiện trạng kiến trúc còn chưa xác minh đầy đủ. Phạm vi thiết kế là Illustrated Campus Diorama, không phải Digital Twin.
+
+### Architectural research — V1.0 RC
+
+| Chỉ số | Kết quả báo cáo |
+|---|---:|
+| Reference Boards | 6/6 |
+| Campus POI | 6 |
+| Hồ sơ ảnh tham chiếu (gồm cả ảnh loại trừ) | 25 |
+| Mẫu màu tái lập | 72/72 |
+| Tệp trong bộ nghiên cứu nội bộ | 93 |
+| Asset sản xuất chính thức | 0 |
+| Ảnh xác nhận quyền phát hành | 0 |
+
+Automated validation được báo cáo PASS; Dashboard Visual QA còn tồn đọng. Dataset nội bộ chưa được phê duyệt công bố. Chi tiết: [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md). Phase 02 Art Direction chưa bắt đầu; phong cách chưa khóa.
 
 ### Interactive experience
 
@@ -153,7 +167,7 @@ Research → Architectural Reference Boards → Art Direction → Design System 
 
 Ưu tiên PNG/WebP trong suốt, SVG khi có vector thật và layer animation độc lập. Chỉ tạo asset chính thức sau khi xác minh tham chiếu, quyền sử dụng và duyệt phong cách.
 
-**Hiện chưa có ảnh hoặc asset kiến trúc chính thức.** Xem [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) để tiếp tục nghiên cứu.
+**Chưa có asset kiến trúc chính thức.** Ảnh nghiên cứu được giữ nội bộ; không đưa ảnh chưa rõ quyền sử dụng lên repository. Xem [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) và [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md).
 
 ---
 
@@ -317,7 +331,8 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 - [x] Concept và yêu cầu nguồn dữ liệu
 - [x] Master Plan V1.2
 - [x] Campus World research brief
-- [ ] Xác minh ảnh, địa chỉ và kiến trúc các cơ sở
+- [x] Tổng hợp nghiên cứu kiến trúc sáu cơ sở (RC; có giới hạn theo báo cáo)
+- [ ] Rà soát quyền sử dụng ảnh và hoàn thành Dashboard Visual QA
 - [ ] Khảo sát nhu cầu và kiểm tra OTP
 - [ ] Chốt phạm vi MVP, độ tuổi, quyền riêng tư
 - [ ] Duyệt Art Direction và UI/UX
@@ -339,8 +354,10 @@ DatingUTH-/
 └── docs/
     ├── planning/
     │   └── MASTER_PLAN.md
-    └── design/
-        └── CAMPUS_WORLD_RESEARCH_PROMPT.md
+    ├── design/
+    │   └── CAMPUS_WORLD_RESEARCH_PROMPT.md
+    └── research/
+        └── CAMPUS_DATASET_V1_RC.md
 ```
 
 **Dự kiến khi triển khai:**
@@ -375,6 +392,7 @@ Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có p
 |---|---|
 | [Project Master Plan V1.2](docs/planning/MASTER_PLAN.md) | Tổng quan sản phẩm, yêu cầu, AI, kiến trúc, bảo mật và roadmap |
 | [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Quy trình nghiên cứu kiến trúc, art direction, asset và animation |
+| [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) | Tổng kết nghiên cứu sáu cơ sở, QA báo cáo, giới hạn thiết kế và quyền sử dụng |
 
 ## 🤝 Contributions
 
