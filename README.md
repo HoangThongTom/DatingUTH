@@ -110,9 +110,9 @@ Không yêu cầu mật khẩu email trường, MSSV công khai, lịch học, �
 
 ### Concept
 
-Mỗi cơ sở UTH được thiết kế thành một mô hình kiến trúc minh họa độc lập, có đặc điểm nhận diện dựa trên hình ảnh thật. Các mô hình cùng sử dụng một Art Direction thống nhất về góc camera, tỷ lệ, đường nét, bảng màu và ánh sáng.
+Mỗi cơ sở UTH được thiết kế thành một mô hình kiến trúc minh họa độc lập, có đặc điểm nhận diện dựa trên hình ảnh thật. Các mô hình cùng sử dụng một Art Direction thống nhất, với góc camera thích ứng theo bằng chứng kiến trúc từng cơ sở.
 
-Phong cách đề xuất: **Cozy Isometric Anime World (2.5D)** — chưa được phê duyệt.
+Phong cách đã xác nhận: **Adaptive Cozy Isometric Anime World (2.5D)** — 17/17 quyết định Art Direction; Bible v1.0 được phê duyệt có điều kiện, chưa khóa Design System.
 
 | Cơ sở trong phạm vi nghiên cứu | Địa chỉ tham khảo |
 |---|---|
@@ -137,7 +137,23 @@ Sáu địa điểm đã có Reference Board theo báo cáo nghiên cứu ngày 
 | Asset sản xuất chính thức | 0 |
 | Ảnh xác nhận quyền phát hành | 0 |
 
-Automated validation được báo cáo PASS; Dashboard Visual QA còn tồn đọng. Dataset nội bộ chưa được phê duyệt công bố. Chi tiết: [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md). Phase 02 Art Direction chưa bắt đầu; phong cách chưa khóa.
+Automated validation được báo cáo PASS; Dashboard Visual QA còn tồn đọng. Dataset nội bộ chưa được phê duyệt công bố. Chi tiết: [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md). Phase 02 Art Direction của Campus World đã hoàn thành có điều kiện. Concept Gate 01 đang chờ duyệt; chưa có concept hoặc asset sản xuất.
+
+### Art Direction — Phase 02
+
+| Hạng mục | Trạng thái |
+|---|---|
+| 17 quyết định AD-01–AD-17 | CONFIRMED — 100% |
+| Final Art Direction Review | APPROVED |
+| Art Direction Bible v1.0 | CONDITIONALLY APPROVED |
+| Campus World Phase 02 | COMPLETED — CONDITIONAL APPROVAL |
+| Concept Gate 01 | READY FOR REVIEW |
+| Design System / renderer | Chưa khóa |
+| Concept / asset production | NOT APPROVED |
+
+**Định hướng:** sáu diorama nền mềm độc lập, hội họa anime trưởng thành, ánh sáng điện ảnh, thời tiết nghệ thuật và chất lượng thích ứng mobile. Golden Hour + Partly Cloudy là hình ảnh thương hiệu; Night + Light Rain là trải nghiệm lãng mạn tham chiếu. Campus List, Reduced Motion và Static là yêu cầu thiết kế.
+
+**Checkpoint tiếp theo:** VO-A-C01 — thử nghiệm Tòa A Võ Oanh, Evergreen, Golden Hour + Partly Cloudy, LOD 1 tham chiếu. Chưa được phép tạo concept trước khi duyệt phạm vi sử dụng nguồn và góc nhìn. Bible và hồ sơ chuyển phiên giữ nội bộ. Xem [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md).
 
 ### Interactive experience
 
@@ -147,17 +163,19 @@ flowchart LR
     B --> C["Highlight và Camera Zoom"]
     C --> D["Campus Information Card"]
     D --> E["Explore Campus"]
-    E --> F["Hồ sơ đã bật khám phá theo cơ sở"]
+    E --> G["Kiểm tra điều kiện, quyền hiển thị và block"]
+    G --> F["Hồ sơ đủ điều kiện và tự nguyện hiển thị"]
 ```
 
 | Thành phần | Thiết kế dự kiến |
 |---|---|
-| Architecture | Cổng, tòa nhà chính, giảng đường có căn cứ ảnh thật |
+| Architecture | Công trình nhận diện có căn cứ; không bắt buộc cổng hoặc mặt khuất |
 | Environment | Cây xanh, đường đi, cảnh quan phù hợp |
-| Ambient animation | Mây trôi, lá bay, cây đung đưa, trái tim |
+| Ambient animation | Mây trôi, lá bay, cây đung đưa; chuyển động có khoảng nghỉ |
 | Interaction | Pan, zoom, hover, select, camera transition |
-| Optional expansion | Day/Night Cycle, Valentine, Tết, Giáng sinh |
-| Real Map | Chế độ địa lý bổ sung nếu cần chỉ đường |
+| Optional expansion | Theme Pack Valentine, Tết, Giáng sinh; thời tiết thực và PWA sau MVP |
+| Day/Night & Weather | Sáu trạng thái thời gian, bốn thời tiết nghệ thuật trong phạm vi MVP mục tiêu |
+| Real Map | Nghiên cứu riêng ngoài MVP |
 
 Các nhân vật chuyển động chỉ để trang trí; không biểu diễn sinh viên thật. Nếu bố cục không đúng tỷ lệ địa lý, phải ghi rõ là bản đồ minh họa. Không hiển thị người đang có mặt tại cơ sở, khoảng cách giữa các cá nhân hoặc vị trí trực tiếp.
 
@@ -243,7 +261,7 @@ Trọng số chưa được kiểm chứng. Chuẩn hóa lại khi thiếu dữ 
 | Layer | Công nghệ đề xuất |
 |---|---|
 | Frontend | Next.js, TypeScript, Tailwind CSS, shadcn/ui |
-| Motion & Campus rendering | SVG, WebP, CSS, GSAP / Motion |
+| Motion & Campus rendering | HTML/CSS + WebP, SVG, Canvas 2D, PixiJS (ứng viên benchmark); GSAP / Motion (nghiên cứu animation) |
 | Backend | Python, FastAPI modular monolith |
 | Database & Auth | PostgreSQL, Supabase Auth, RLS |
 | Messaging & Storage | Supabase Realtime, private Storage |
@@ -316,7 +334,7 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 |---|---|---|---|
 | 01 · Research | 1 | Khảo sát nhu cầu, DatingVNU, ảnh cơ sở, OTP feasibility | Tiếp theo |
 | 02 · Planning | 2 | PRD, user stories, age/privacy policy | Bản nháp |
-| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Chưa bắt đầu |
+| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Campus World Art Direction hoàn thành có điều kiện; UI/UX sản phẩm và prototype chưa hoàn thành |
 | 04 · System Design | 4 | ERD, API, security architecture | Chưa bắt đầu |
 | 05 · Core Development | 5–7 | Auth, profile, discovery, match, chat | Chưa bắt đầu |
 | 06 · AI & Campus | 8–9 | Recommendation baseline, Campus World integration | Chưa bắt đầu |
@@ -335,7 +353,11 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 - [ ] Rà soát quyền sử dụng ảnh và hoàn thành Dashboard Visual QA
 - [ ] Khảo sát nhu cầu và kiểm tra OTP
 - [ ] Chốt phạm vi MVP, độ tuổi, quyền riêng tư
-- [ ] Duyệt Art Direction và UI/UX
+- [x] Xác nhận 17 quyết định Campus World Art Direction
+- [x] Tổng duyệt và phê duyệt có điều kiện Art Direction Bible v1.0
+- [x] Chuẩn bị Handoff và Concept Gate 01 (nội bộ)
+- [ ] Duyệt quyền nguồn và phạm vi thử nghiệm VO-A-C01
+- [ ] Duyệt Design System và UI/UX sản phẩm
 - [ ] Hoàn thiện asset minh họa
 - [ ] Chốt stack, ERD và API
 - [ ] Phát triển source code và AI baseline
@@ -355,7 +377,8 @@ DatingUTH-/
     ├── planning/
     │   └── MASTER_PLAN.md
     ├── design/
-    │   └── CAMPUS_WORLD_RESEARCH_PROMPT.md
+    │   ├── CAMPUS_WORLD_RESEARCH_PROMPT.md
+    │   └── ART_DIRECTION_PHASE_02.md
     └── research/
         └── CAMPUS_DATASET_V1_RC.md
 ```
@@ -393,6 +416,7 @@ Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có p
 | [Project Master Plan V1.2](docs/planning/MASTER_PLAN.md) | Tổng quan sản phẩm, yêu cầu, AI, kiến trúc, bảo mật và roadmap |
 | [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Quy trình nghiên cứu kiến trúc, art direction, asset và animation |
 | [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) | Tổng kết nghiên cứu sáu cơ sở, QA báo cáo, giới hạn thiết kế và quyền sử dụng |
+| [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md) | 17 quyết định, phạm vi MVP, trạng thái Bible và Concept Gate 01 |
 
 ## 🤝 Contributions
 
