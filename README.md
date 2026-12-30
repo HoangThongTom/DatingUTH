@@ -6,7 +6,8 @@
 
 *Cùng trường, cùng tần số, biết đâu cùng tương lai.*
 
-![Status: Planning](https://img.shields.io/badge/Status-Research%20%26%20Planning-DB2777?style=for-the-badge)
+![Status: Product Design](https://img.shields.io/badge/Status-Product%20Design-DB2777?style=for-the-badge)
+![Product Design: 8/16](https://img.shields.io/badge/Product%20Design-8%2F16%20(50%25)-0F766E?style=for-the-badge)
 ![Plan: V1.2](https://img.shields.io/badge/Master%20Plan-V1.2-7C3AED?style=for-the-badge)
 ![Platform: Web](https://img.shields.io/badge/Platform-Web%20First-2563EB?style=for-the-badge)
 ![Project: Independent](https://img.shields.io/badge/Project-Independent-0F766E?style=for-the-badge)
@@ -18,7 +19,27 @@
 </div>
 
 > [!IMPORTANT]
-> DatingUTH đang trong giai đoạn nghiên cứu và lập kế hoạch, chưa có ứng dụng hoạt động hoặc bản triển khai công khai. Đây là dự án sinh viên độc lập, không phải sản phẩm chính thức của Trường Đại học Giao thông vận tải TP.HCM (UTH). Các tính năng, công nghệ và mốc thời gian dưới đây là định hướng phát triển, không phải tính năng đã hoàn thành.
+> DatingUTH đang trong giai đoạn thiết kế sản phẩm và lập kế hoạch kỹ thuật; đã kết thúc thử nghiệm Campus World trên công trình hư cấu, chưa có ứng dụng hẹn hò hoạt động hoặc bản triển khai công khai. Đây là dự án sinh viên độc lập, không phải sản phẩm chính thức của Trường Đại học Giao thông vận tải TP.HCM (UTH). Các tính năng, công nghệ và mốc thời gian dưới đây là định hướng phát triển, không phải tính năng đã hoàn thành.
+
+---
+
+## 📌 Tiến độ hiện tại — 30/12/2026
+
+| Hạng mục | Trạng thái |
+|---|---|
+| Nghiên cứu kiến trúc | Hoàn thành có điều kiện |
+| Campus World Art Direction | 17/17 quyết định; Bible phê duyệt có điều kiện |
+| Thử nghiệm công trình hư cấu SVG / Blender / ARS / Web | Hoàn thành R&D; bằng chứng khả thi kỹ thuật |
+| Group 01 — Brand Identity & Visual Foundation | 4/4 |
+| Group 02 — Navigation & Layout | 3/3 |
+| Group 03 — User Experience & Privacy | 1/4 |
+| Product Design | **8/16 — 50%** |
+| PD-09 — Authentication | E+ đề xuất, chờ phê duyệt |
+| VO-A-C01 | ON HOLD — quyền sử dụng chưa xác nhận |
+| Design System / Tech Stack | Chưa khóa |
+| Source code ứng dụng | Chưa bắt đầu |
+
+Chi tiết: [Tiến độ Product Design và tổng kết R&D](docs/design/PRODUCT_DESIGN_PROGRESS.md).
 
 ---
 
@@ -45,7 +66,7 @@ DatingUTH là dự án xây dựng nền tảng hẹn hò và kết nối dành 
 | Dữ liệu nhà trường | Không truy cập database, cổng sinh viên hoặc danh sách sinh viên |
 | Nguồn dữ liệu AI | Hồ sơ tự khai và phản hồi tương tác được phép sử dụng |
 | Vị trí | Chỉ cơ sở học tập tự chọn; không theo dõi GPS |
-| Độ tuổi | MVP hẹn hò đề xuất 18+; cơ chế bảo đảm độ tuổi chưa chốt |
+| Độ tuổi | MVP hẹn hò 18+ đã xác nhận; cơ chế bảo đảm độ tuổi chưa chốt |
 | Phạm vi | Web mobile-first trước, ứng dụng native sau |
 
 Xác thực email chỉ chứng minh quyền kiểm soát hộp thư, không tự chứng minh danh tính, tuổi hay tình trạng sinh viên hiện tại.
@@ -79,12 +100,13 @@ flowchart TD
     A["Truy cập DatingUTH"] --> B["Nhập email @ut.edu.vn"]
     B --> C{"Xác thực OTP"}
     C -->|Không hợp lệ| B
-    C -->|Thành công| D{"Đủ điều kiện độ tuổi?"}
+    C -->|Thành công| D{"Đã xác minh đủ 18+ và tư cách sinh viên?"}
     D -->|Không| X["Không mở chế độ hẹn hò"]
     D -->|Có| E["Đồng ý điều khoản và quyền riêng tư"]
     E --> F["Tự tạo hồ sơ và sở thích"]
-    F --> G["Chọn tiêu chí và cơ sở học tập"]
-    G --> H["Discovery / Campus World"]
+    F --> G["Chọn tiêu chí; campus tùy chọn"]
+    G --> P["Xem trước và chủ động kích hoạt hồ sơ"]
+    P --> H["Discovery / Campus World"]
     H --> I{"Hai bên cùng Like?"}
     I -->|Chưa| H
     I -->|Có| J["Mutual Match"]
@@ -147,13 +169,13 @@ Automated validation được báo cáo PASS; Dashboard Visual QA còn tồn đ�
 | Final Art Direction Review | APPROVED |
 | Art Direction Bible v1.0 | CONDITIONALLY APPROVED |
 | Campus World Phase 02 | COMPLETED — CONDITIONAL APPROVAL |
-| Concept Gate 01 | READY FOR REVIEW |
+| Concept Gate 01 / VO-A-C01 | ON HOLD — quyền sử dụng nguồn chưa xác nhận |
 | Design System / renderer | Chưa khóa |
 | Concept / asset production | NOT APPROVED |
 
 **Định hướng:** sáu diorama nền mềm độc lập, hội họa anime trưởng thành, ánh sáng điện ảnh, thời tiết nghệ thuật và chất lượng thích ứng mobile. Golden Hour + Partly Cloudy là hình ảnh thương hiệu; Night + Light Rain là trải nghiệm lãng mạn tham chiếu. Campus List, Reduced Motion và Static là yêu cầu thiết kế.
 
-**Checkpoint tiếp theo:** VO-A-C01 — thử nghiệm Tòa A Võ Oanh, Evergreen, Golden Hour + Partly Cloudy, LOD 1 tham chiếu. Chưa được phép tạo concept trước khi duyệt phạm vi sử dụng nguồn và góc nhìn. Bible và hồ sơ chuyển phiên giữ nội bộ. Xem [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md).
+**Checkpoint kiến trúc:** VO-A-C01 — Tòa A Võ Oanh vẫn tạm giữ. R&D công trình hư cấu đã kết thúc tại ARS V0.2 và CAMPUS-WEB-TEST-01; Blender/EEVEE và cảnh 2.5D dựng sẵn là hướng kỹ thuật ưu tiên có điều kiện, chưa nghiệm thu sản xuất. MVP có thể hoạt động với Campus List ngay cả khi asset chưa được phát hành. Bible và hồ sơ chuyển phiên giữ nội bộ. Xem [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md).
 
 ### Interactive experience
 
@@ -324,7 +346,7 @@ Quan hệ campus nhiều-nhiều hỗ trợ sinh viên học ở nhiều cơ s�
 - Không tiết lộ cơ sở đã ẩn thông qua bộ lọc hoặc thống kê.
 - Không commit secrets, hồ sơ thật, ảnh cá nhân hoặc tin nhắn vào GitHub.
 
-Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành cho người từ 18 tuổi; nếu mở rộng chế độ kết bạn/học tập cho người chưa thành niên, cần tách nhóm tuổi và đánh giá an toàn riêng trước khi triển khai.
+Sinh viên có thể nhập học khi 17 tuổi. MVP dating dành cho người từ 18 tuổi; nếu mở rộng chế độ kết bạn/học tập cho người chưa thành niên, cần tách nhóm tuổi và đánh giá an toàn riêng trước khi triển khai.
 
 ---
 
@@ -334,7 +356,7 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 |---|---|---|---|
 | 01 · Research | 1 | Khảo sát nhu cầu, DatingVNU, ảnh cơ sở, OTP feasibility | Tiếp theo |
 | 02 · Planning | 2 | PRD, user stories, age/privacy policy | Bản nháp |
-| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Campus World Art Direction hoàn thành có điều kiện; UI/UX sản phẩm và prototype chưa hoàn thành |
+| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Campus World Art Direction hoàn thành có điều kiện; R&D kỹ thuật hoàn thành; Product Design 8/16 |
 | 04 · System Design | 4 | ERD, API, security architecture | Chưa bắt đầu |
 | 05 · Core Development | 5–7 | Auth, profile, discovery, match, chat | Chưa bắt đầu |
 | 06 · AI & Campus | 8–9 | Recommendation baseline, Campus World integration | Chưa bắt đầu |
@@ -352,12 +374,16 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 - [x] Tổng hợp nghiên cứu kiến trúc sáu cơ sở (RC; có giới hạn theo báo cáo)
 - [ ] Rà soát quyền sử dụng ảnh và hoàn thành Dashboard Visual QA
 - [ ] Khảo sát nhu cầu và kiểm tra OTP
-- [ ] Chốt phạm vi MVP, độ tuổi, quyền riêng tư
+- [x] Xác nhận định hướng MVP hẹn hò 18+
+- [ ] Xác nhận cơ chế xác minh tuổi, tư cách sinh viên và chính sách quyền riêng tư
 - [x] Xác nhận 17 quyết định Campus World Art Direction
 - [x] Tổng duyệt và phê duyệt có điều kiện Art Direction Bible v1.0
 - [x] Chuẩn bị Handoff và Concept Gate 01 (nội bộ)
 - [ ] Duyệt quyền nguồn và phạm vi thử nghiệm VO-A-C01
-- [ ] Duyệt Design System và UI/UX sản phẩm
+- [x] Kết thúc thử nghiệm công trình hư cấu và CAMPUS-WEB-TEST-01
+- [x] Duyệt Product Design Group 01 và Group 02
+- [x] Duyệt PD-08 — Onboarding
+- [ ] Duyệt PD-09 đến PD-16, hoàn thiện Design System và UI/UX sản phẩm
 - [ ] Hoàn thiện asset minh họa
 - [ ] Chốt stack, ERD và API
 - [ ] Phát triển source code và AI baseline
@@ -371,14 +397,15 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating đề xuất dành c
 **Hiện tại:**
 
 ```text
-DatingUTH-/
+DatingUTH/
 ├── README.md
 └── docs/
     ├── planning/
     │   └── MASTER_PLAN.md
     ├── design/
     │   ├── CAMPUS_WORLD_RESEARCH_PROMPT.md
-    │   └── ART_DIRECTION_PHASE_02.md
+    │   ├── ART_DIRECTION_PHASE_02.md
+    │   └── PRODUCT_DESIGN_PROGRESS.md
     └── research/
         └── CAMPUS_DATASET_V1_RC.md
 ```
@@ -386,7 +413,7 @@ DatingUTH-/
 **Dự kiến khi triển khai:**
 
 ```text
-DatingUTH-/
+DatingUTH/
 ├── frontend/          # Web app and UI
 ├── backend/           # API, matching and moderation
 ├── ai-engine/         # Research, evaluation, synthetic datasets
@@ -403,8 +430,8 @@ Các thư mục source code ở sơ đồ thứ hai chưa được tạo.
 Hiện repository chỉ chứa tài liệu. Để đọc và nghiên cứu:
 
 ```bash
-git clone https://github.com/HoangThongTom/DatingUTH-.git
-cd DatingUTH-
+git clone https://github.com/HoangThongTom/DatingUTH.git
+cd DatingUTH
 ```
 
 Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có package manifest, môi trường backend hoặc lệnh chạy ứng dụng. Hướng dẫn cài đặt sẽ bổ sung khi source code tồn tại.
@@ -417,6 +444,7 @@ Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có p
 | [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Quy trình nghiên cứu kiến trúc, art direction, asset và animation |
 | [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) | Tổng kết nghiên cứu sáu cơ sở, QA báo cáo, giới hạn thiết kế và quyền sử dụng |
 | [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md) | 17 quyết định, phạm vi MVP, trạng thái Bible và Concept Gate 01 |
+| [Product Design Progress](docs/design/PRODUCT_DESIGN_PROGRESS.md) | Tổng kết R&D và checkpoint 8/16 quyết định sản phẩm |
 
 ## 🤝 Contributions
 
