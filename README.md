@@ -25,6 +25,36 @@
 
 ## 📌 Tiến độ hiện tại — 31/12/2026
 
+### Biểu đồ tiến độ tổng quan
+
+```mermaid
+pie showData
+    title Checklist toàn dự án — 50,0% hạng mục đã đánh dấu hoàn thành
+    "Đã hoàn thành" : 12
+    "Chưa hoàn thành" : 12
+```
+
+| Phạm vi theo dõi | Tiến độ trực quan | Hoàn thành |
+|---|:---|---:|
+| Checklist toàn dự án | `████████░░░░░░░░` | **12/24 · 50,0%** |
+| Campus World Art Direction (quyết định AD) | `████████████████` | 17/17 · 100% |
+| Product Design (quyết định PD) | `██████████████░░` | **14/16 · 87,5%** |
+
+### Tiến độ từng nhóm Product Design
+
+| Nhóm | Tiến độ | Hoàn thành |
+|---|:---|---:|
+| 01 · Brand Identity & Visual Foundation | `████████████████` | 4/4 · 100% |
+| 02 · Navigation & Layout | `████████████████` | 3/3 · 100% |
+| 03 · User Experience & Privacy | `████████████████` | 4/4 · 100% |
+| 04 · Connection Experience | `████████████████` | 3/3 · 100% |
+| 05 · Accessibility & Motion | `░░░░░░░░░░░░░░░░` | 0/2 · 0% |
+| **Tổng Product Design** | `██████████████░░` | **14/16 · 87,5%** |
+
+> Tỷ lệ checklist = số mục đã đánh dấu hoàn thành / tổng số mục trong Progress checklist bên dưới. Các mục không có trọng số nên đây không phải tỷ lệ hoàn thành mã nguồn, khối lượng công việc hay mức sẵn sàng phát hành. 100% quyết định Art Direction vẫn là phê duyệt có điều kiện; 87,5% chỉ là tiến độ Product Design. Biểu đồ là snapshot được cập nhật cùng các checkpoint, không tự động đồng bộ khi sửa checklist.
+
+### Trạng thái chi tiết
+
 | Hạng mục | Trạng thái |
 |---|---|
 | Nghiên cứu kiến trúc | Hoàn thành có điều kiện |
