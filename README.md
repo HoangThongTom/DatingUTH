@@ -7,7 +7,7 @@
 *Cùng trường, cùng tần số, biết đâu cùng tương lai.*
 
 ![Status: Product Design](https://img.shields.io/badge/Status-Product%20Design-DB2777?style=for-the-badge)
-![Product Design: 8/16](https://img.shields.io/badge/Product%20Design-8%2F16%20(50%25)-0F766E?style=for-the-badge)
+![Product Design: 14/16](https://img.shields.io/badge/Product%20Design-14%2F16%20(87.5%25)-0F766E?style=for-the-badge)
 ![Plan: V1.2](https://img.shields.io/badge/Master%20Plan-V1.2-7C3AED?style=for-the-badge)
 ![Platform: Web](https://img.shields.io/badge/Platform-Web%20First-2563EB?style=for-the-badge)
 ![Project: Independent](https://img.shields.io/badge/Project-Independent-0F766E?style=for-the-badge)
@@ -23,7 +23,7 @@
 
 ---
 
-## 📌 Tiến độ hiện tại — 30/12/2026
+## 📌 Tiến độ hiện tại — 31/12/2026
 
 | Hạng mục | Trạng thái |
 |---|---|
@@ -32,9 +32,13 @@
 | Thử nghiệm công trình hư cấu SVG / Blender / ARS / Web | Hoàn thành R&D; bằng chứng khả thi kỹ thuật |
 | Group 01 — Brand Identity & Visual Foundation | 4/4 |
 | Group 02 — Navigation & Layout | 3/3 |
-| Group 03 — User Experience & Privacy | 1/4 |
-| Product Design | **8/16 — 50%** |
-| PD-09 — Authentication | E+ đề xuất, chờ phê duyệt |
+| Group 03 — User Experience & Privacy | 4/4 |
+| Group 04 — Connection Experience | 3/3 |
+| Group 05 — Accessibility & Motion | 0/2 |
+| Product Design | **14/16 — 87,5%** |
+| PD-15 — Accessibility | D+ đề xuất, chờ phê duyệt |
+| PD-16 — Motion Design | Chưa xét duyệt |
+| Community Guidelines & Moderation | Draft v0.1 — chờ duyệt riêng |
 | VO-A-C01 | ON HOLD — quyền sử dụng chưa xác nhận |
 | Design System / Tech Stack | Chưa khóa |
 | Source code ứng dụng | Chưa bắt đầu |
@@ -61,7 +65,7 @@ DatingUTH là dự án xây dựng nền tảng hẹn hò và kết nối dành 
 
 | Hạng mục | Định hướng |
 |---|---|
-| Đăng nhập | Email thuộc đúng domain `@ut.edu.vn`, dự kiến xác thực OTP |
+| Đăng nhập | Passwordless theo lớp; OTP email trường có điều kiện, Passkey nghiên cứu nâng cao, SSO chỉ khi UTH cho phép |
 | Hồ sơ | Sinh viên tự nhập và tự quản lý |
 | Dữ liệu nhà trường | Không truy cập database, cổng sinh viên hoặc danh sách sinh viên |
 | Nguồn dữ liệu AI | Hồ sơ tự khai và phản hồi tương tác được phép sử dụng |
@@ -78,16 +82,16 @@ Xác thực email chỉ chứng minh quyền kiểm soát hộp thư, không t�
 | Module | Mô tả | Phiên bản dự kiến |
 |---|---|---|
 | Authentication | Đăng nhập email UTH, OTP, quản lý phiên | V1 |
-| Eligibility & Consent | Kiểm tra điều kiện tuổi, điều khoản và đồng ý xử lý dữ liệu | V1 |
+| Eligibility & Consent | Xác minh độc lập tuổi 18+, tư cách sinh viên và email; đồng thuận, xem trước và kích hoạt hồ sơ | V1 |
 | Personal Profile | Tên hiển thị, ảnh, bio, ngành, sở thích | V1 |
 | Preferences | Tiêu chí tìm kiếm, mục tiêu kết nối, quyền hiển thị | V1 |
-| Discovery | Khám phá hồ sơ phù hợp, Like / Pass | V1 |
-| Mutual Matching | Ghép đôi khi cả hai đồng ý | V1 |
-| Real-time Chat | Nhắn tin sau khi match | V1 |
+| Discovery | Một hồ sơ mỗi lần, ưu tiên tính cách, Like/Pass và hoàn tác Pass có điều kiện | V1 |
+| Mutual Matching | Like hai chiều, kiểm tra quyền máy chủ; rút Like trước Match, không ép nhắn tin | V1 |
+| Real-time Chat | Text-first: văn bản, emoji, reply, Delete for Me; gửi ảnh và giọng nói sau MVP | V1 |
 | UTH Campus World | Bản đồ minh họa động, chọn và khám phá cơ sở | V1 |
 | Recommendation | Xếp hạng hồ sơ đủ điều kiện bằng thuật toán gợi ý | V1 |
-| Privacy & Safety | Ẩn hồ sơ, unmatch, block, report, xóa tài khoản | V1 |
-| Administration | Kiểm duyệt, xử lý báo cáo, quản trị quyền truy cập | V1 |
+| Privacy & Safety | Privacy Center, quyền từng trường, block/unmatch/report, khiếu nại, xuất và xóa dữ liệu | V1 |
+| Administration | Kiểm duyệt theo vụ việc, bằng chứng tối thiểu, RBAC, audit log và khiếu nại | V1 |
 | Secret Crush / AI Icebreaker | Crush bí mật và gợi ý mở đầu trò chuyện | V2 |
 | Friendship / Study Mode | Tìm bạn bè, bạn học và đồng đội; cần đánh giá an toàn riêng | V2 |
 | Campus Events / Seasonal Themes | Sự kiện và chủ đề bản đồ theo mùa | V3 |
@@ -119,7 +123,7 @@ flowchart TD
 | Nhóm | Dữ liệu dự kiến |
 |---|---|
 | Xác thực riêng tư | Email, trạng thái xác thực, ngày sinh |
-| Hồ sơ hiển thị | Tên hiển thị, tuổi tính từ ngày sinh, ảnh |
+| Hồ sơ hiển thị | Tên hiển thị và ảnh chính khi kích hoạt; tuổi cụ thể chỉ khi có dữ liệu đáng tin cậy và quyền hiển thị |
 | Tự chọn | Bio, ngành, khoa, khóa, giới tính, tính cách, MBTI, cơ sở |
 | Sở thích | Âm nhạc, phim, thể thao, công nghệ, học tập, du lịch |
 | Tiêu chí riêng tư | Khoảng tuổi phù hợp, mục tiêu kết nối, ưu tiên cơ sở |
@@ -229,7 +233,7 @@ flowchart TD
     H -.-> E
 ```
 
-Bộ lọc kiểm tra độ tuổi, xác thực, khả năng hiển thị hồ sơ, tiêu chí hai chiều và block trước khi tính điểm.
+Bộ lọc kiểm tra độ tuổi, tư cách sinh viên, xác thực, khả năng hiển thị, block, trạng thái hạn chế và tiêu chí hai chiều trước khi tính điểm. Chỉ sử dụng đặc trưng được cấp quyền, đa dạng hóa và kiểm tra lại quyền trước khi trả kết quả. MVP ưu tiên rule-based + content-based; không chấm ngoại hình, không hiển thị phần trăm tương thích và không dùng nội dung Chat hay lịch sử kiểm duyệt để tính điểm.
 
 ### Công thức thử nghiệm
 
@@ -340,13 +344,27 @@ Quan hệ campus nhiều-nhiều hỗ trợ sinh viên học ở nhiều cơ s�
 - HTTPS, quản lý phiên, kiểm soát quyền API và RLS.
 - Ảnh lưu ở private bucket; URL giới hạn thời gian, loại bỏ EXIF.
 - Không công khai email, ngày sinh đầy đủ, MSSV hay GPS.
-- Chỉ mở chat sau mutual match; thu hồi quyền chat khi unmatch/block.
-- Cho phép báo cáo, chặn, ẩn hồ sơ và yêu cầu xóa dữ liệu.
+- Chỉ mở chat sau mutual match và kiểm tra quyền liên tục; thu hồi quyền khi unmatch/block hoặc đình chỉ toàn bộ. Không tự khôi phục Match/Chat sau đình chỉ.
+- Cho phép báo cáo, chặn, ẩn hồ sơ, khiếu nại, xuất và yêu cầu xóa dữ liệu. Thông báo Private mặc định.
 - Admin có MFA, quyền tối thiểu và audit logs; không tự do đọc tin nhắn.
-- Không tiết lộ cơ sở đã ẩn thông qua bộ lọc hoặc thống kê.
+- Không tiết lộ cơ sở đã ẩn thông qua bộ lọc, AI hoặc thống kê. Khi ẩn Campus, thu hồi quyền Campus Discovery và sử dụng Campus cho AI trong MVP.
 - Không commit secrets, hồ sơ thật, ảnh cá nhân hoặc tin nhắn vào GitHub.
 
 Sinh viên có thể nhập học khi 17 tuổi. MVP dating dành cho người từ 18 tuổi; nếu mở rộng chế độ kết bạn/học tập cho người chưa thành niên, cần tách nhóm tuổi và đánh giá an toàn riêng trước khi triển khai.
+
+---
+
+## 🛡️ Nội quy cộng đồng & kiểm duyệt
+
+DatingUTH hướng đến kết nối chân thành, văn minh và an toàn. Định hướng nội quy cấm tìm FWB/ONS, gạ gẫm tình dục, yêu cầu hoặc gửi ảnh nhạy cảm, quấy rối, xúc phạm, đe dọa, cưỡng ép, giả mạo, lừa đảo và xâm phạm quyền riêng tư. Tán tỉnh lịch sự, từ chối và trao đổi ranh giới cá nhân không mặc định là vi phạm.
+
+Khung xử lý ứng viên gồm cảnh cáo, hạn chế 6 giờ, đình chỉ 24 giờ/3 ngày/7 ngày/30 ngày và cấm vĩnh viễn. Có biện pháp đình chỉ bảo vệ có thời hạn xem xét, không phải kết luận vi phạm. Mức phạt cụ thể chưa khóa; cần xét bằng chứng, ngữ cảnh, mức độ gây hại và tái phạm hợp lệ. Người dùng được khiếu nại.
+
+AI hỗ trợ phân loại hồ sơ, ảnh và bằng chứng báo cáo; không tự xử phạt chỉ dựa vào từ khóa hoặc dự đoán, không mặc định quét toàn bộ hội thoại riêng tư. Moderator chỉ truy cập chứng cứ cần thiết theo vụ việc. Ba tài liệu nội quy, kiểm duyệt và ma trận xử phạt vẫn ở Draft v0.1, chờ vòng phê duyệt riêng; bản chi tiết giữ cục bộ.
+
+## ♿ Accessibility — đang xét duyệt
+
+PD-15 đề xuất Vietnamese-first Adaptive Accessibility, mục tiêu WCAG 2.2 AA, hỗ trợ chữ lớn, keyboard, screen reader, OTP dễ tiếp cận, Campus List và Reduced Motion. Báo cáo thiết kế đã đo 66 cặp màu ứng viên; cần điều chỉnh vai trò màu chữ, viền chức năng và focus ring. Chưa kiểm thử 11 viewport trên ứng dụng thực tế, chưa tuyên bố đạt WCAG. PD-15 và PD-16 chưa phê duyệt.
 
 ---
 
@@ -356,7 +374,7 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating dành cho người t
 |---|---|---|---|
 | 01 · Research | 1 | Khảo sát nhu cầu, DatingVNU, ảnh cơ sở, OTP feasibility | Tiếp theo |
 | 02 · Planning | 2 | PRD, user stories, age/privacy policy | Bản nháp |
-| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Campus World Art Direction hoàn thành có điều kiện; R&D kỹ thuật hoàn thành; Product Design 8/16 |
+| 03 · Branding & UI/UX | 3 | Art Direction, Design System, prototype | Campus World Art Direction hoàn thành có điều kiện; R&D kỹ thuật hoàn thành; Product Design 14/16 (87,5%) |
 | 04 · System Design | 4 | ERD, API, security architecture | Chưa bắt đầu |
 | 05 · Core Development | 5–7 | Auth, profile, discovery, match, chat | Chưa bắt đầu |
 | 06 · AI & Campus | 8–9 | Recommendation baseline, Campus World integration | Chưa bắt đầu |
@@ -381,9 +399,11 @@ Sinh viên có thể nhập học khi 17 tuổi. MVP dating dành cho người t
 - [x] Chuẩn bị Handoff và Concept Gate 01 (nội bộ)
 - [ ] Duyệt quyền nguồn và phạm vi thử nghiệm VO-A-C01
 - [x] Kết thúc thử nghiệm công trình hư cấu và CAMPUS-WEB-TEST-01
-- [x] Duyệt Product Design Group 01 và Group 02
-- [x] Duyệt PD-08 — Onboarding
-- [ ] Duyệt PD-09 đến PD-16, hoàn thiện Design System và UI/UX sản phẩm
+- [x] Duyệt Product Design Group 01 đến Group 04 (PD-01–PD-14)
+- [x] Ghi nhận yêu cầu nội quy và kiểm duyệt cộng đồng; dự thảo v0.1
+- [ ] Duyệt PD-15 — Accessibility và PD-16 — Motion Design
+- [ ] Final Product Design Review và duyệt Community Guidelines & Moderation Policy
+- [ ] Hoàn thiện và khóa Design System
 - [ ] Hoàn thiện asset minh họa
 - [ ] Chốt stack, ERD và API
 - [ ] Phát triển source code và AI baseline
@@ -444,7 +464,7 @@ Mở thư mục bằng IDE và đọc các tài liệu bên dưới. Chưa có p
 | [Campus World Research Prompt](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md) | Quy trình nghiên cứu kiến trúc, art direction, asset và animation |
 | [Campus Dataset V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) | Tổng kết nghiên cứu sáu cơ sở, QA báo cáo, giới hạn thiết kế và quyền sử dụng |
 | [Phase 02 Art Direction](docs/design/ART_DIRECTION_PHASE_02.md) | 17 quyết định, phạm vi MVP, trạng thái Bible và Concept Gate 01 |
-| [Product Design Progress](docs/design/PRODUCT_DESIGN_PROGRESS.md) | Tổng kết R&D và checkpoint 8/16 quyết định sản phẩm |
+| [Product Design Progress](docs/design/PRODUCT_DESIGN_PROGRESS.md) | Tổng kết R&D, checkpoint 14/16, quyền riêng tư, Matching, Chat, kiểm duyệt và Accessibility đang xét duyệt |
 
 ## 🤝 Contributions
 
