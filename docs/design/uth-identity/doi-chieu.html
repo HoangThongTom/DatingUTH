@@ -1,0 +1,14 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DatingUTH · Bốn phương án</title>
+<style>
+@font-face{font-family:UTH;src:url(InterVariable.woff2);font-weight:100 900}
+body{font:16px/1.5 UTH,system-ui,sans-serif;color:#342d32;background:#faf6f0;margin:0 auto;max-width:1550px;padding:18px}h1{font-size:24px;color:#913b4c;margin:8px 0}nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px}a{color:#195a59}select{font:inherit;max-width:100%;min-height:44px;background:white;color:#342d32;padding:8px;border:1px solid #195a59;border-radius:10px}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}figure{margin:0}figcaption{font-weight:600;margin:12px 0}img{display:block;max-width:100%;margin:auto}footer{margin:1em 0;font-size:14px}@media(max-width:680px){main{display:block}}
+</style>
+<h1>DatingUTH · Bốn hướng nhận diện</h1>
+<nav><select aria-label="Màn hình"><option>Chào mừng</option><option selected>Khám phá</option><option>Ghép đôi</option><option>Hộp thư</option><option>Hồ sơ</option><option>Cơ sở</option><option>Quyền riêng tư</option></select><select aria-label="Kích thước"><option value="390">Điện thoại · 390 × 844</option><option value="768">Máy tính bảng · 768 × 1024</option><option value="1366">Máy tính · 1366 × 768</option></select><a href="index.html">Thử giao diện và biểu tượng</a></nav>
+<main></main>
+<footer>Ảnh vùng giao diện trên Edge ở kích thước cửa sổ đã chọn. Mở từng ảnh để xem kích thước gốc. Dữ liệu giả lập của dự án sinh viên độc lập.</footer>
+<script>
+const [page,device]=document.querySelectorAll('select'),grid=document.querySelector('main');
+function draw(){grid.replaceChildren();['A · UTH Modern Identity','B · UTH Romantic Premium','C · UTH Campus Life','D · Adaptive UTH Campus Identity'].forEach(name=>{let f=document.createElement('figure'),img=document.createElement('img'),link=document.createElement('a'),cap=document.createElement('figcaption');link.href=img.src=name[0]+'-'+device.value+'-'+page.selectedIndex+'.png';cap.textContent=name;img.alt=name+' · '+page.value;link.append(img);f.append(cap,link);grid.append(f)})}
+document.onchange=draw;draw()
+</script></html>

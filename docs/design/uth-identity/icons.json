@@ -1,0 +1,524 @@
+[
+  {
+    "id": "datinguth",
+    "name": "DatingUTH",
+    "style": "outline",
+    "path": "outline/datinguth.svg"
+  },
+  {
+    "id": "discovery",
+    "name": "Khám phá",
+    "style": "outline",
+    "path": "outline/discovery.svg"
+  },
+  {
+    "id": "campus",
+    "name": "Campus World",
+    "style": "outline",
+    "path": "outline/campus.svg"
+  },
+  {
+    "id": "like",
+    "name": "Thích",
+    "style": "outline",
+    "path": "outline/like.svg"
+  },
+  {
+    "id": "pass",
+    "name": "Bỏ qua",
+    "style": "outline",
+    "path": "outline/pass.svg"
+  },
+  {
+    "id": "match",
+    "name": "Ghép đôi",
+    "style": "outline",
+    "path": "outline/match.svg"
+  },
+  {
+    "id": "inbox",
+    "name": "Hộp thư",
+    "style": "outline",
+    "path": "outline/inbox.svg"
+  },
+  {
+    "id": "chat",
+    "name": "Trò chuyện",
+    "style": "outline",
+    "path": "outline/chat.svg"
+  },
+  {
+    "id": "profile",
+    "name": "Hồ sơ",
+    "style": "outline",
+    "path": "outline/profile.svg"
+  },
+  {
+    "id": "ai",
+    "name": "Gợi ý AI",
+    "style": "outline",
+    "path": "outline/ai.svg"
+  },
+  {
+    "id": "interests",
+    "name": "Sở thích",
+    "style": "outline",
+    "path": "outline/interests.svg"
+  },
+  {
+    "id": "select-campus",
+    "name": "Chọn cơ sở",
+    "style": "outline",
+    "path": "outline/select-campus.svg"
+  },
+  {
+    "id": "notifications",
+    "name": "Thông báo",
+    "style": "outline",
+    "path": "outline/notifications.svg"
+  },
+  {
+    "id": "privacy",
+    "name": "Riêng tư",
+    "style": "outline",
+    "path": "outline/privacy.svg"
+  },
+  {
+    "id": "security",
+    "name": "Bảo mật",
+    "style": "outline",
+    "path": "outline/security.svg"
+  },
+  {
+    "id": "settings",
+    "name": "Cài đặt",
+    "style": "outline",
+    "path": "outline/settings.svg"
+  },
+  {
+    "id": "block",
+    "name": "Chặn",
+    "style": "outline",
+    "path": "outline/block.svg"
+  },
+  {
+    "id": "report",
+    "name": "Báo cáo",
+    "style": "outline",
+    "path": "outline/report.svg"
+  },
+  {
+    "id": "appeal",
+    "name": "Khiếu nại",
+    "style": "outline",
+    "path": "outline/appeal.svg"
+  },
+  {
+    "id": "auth",
+    "name": "Xác thực",
+    "style": "outline",
+    "path": "outline/auth.svg"
+  },
+  {
+    "id": "eligibility",
+    "name": "Tư cách sinh viên",
+    "style": "outline",
+    "path": "outline/eligibility.svg"
+  },
+  {
+    "id": "empty",
+    "name": "Chưa có kết nối",
+    "style": "outline",
+    "path": "outline/empty.svg"
+  },
+  {
+    "id": "loading",
+    "name": "Đang tải",
+    "style": "outline",
+    "path": "outline/loading.svg"
+  },
+  {
+    "id": "vo-oanh",
+    "name": "Võ Oanh",
+    "style": "outline",
+    "path": "outline/vo-oanh.svg"
+  },
+  {
+    "id": "an-khanh",
+    "name": "An Khánh",
+    "style": "outline",
+    "path": "outline/an-khanh.svg"
+  },
+  {
+    "id": "to-ky",
+    "name": "Tô Ký",
+    "style": "outline",
+    "path": "outline/to-ky.svg"
+  },
+  {
+    "id": "dao-tri",
+    "name": "Đào Trí",
+    "style": "outline",
+    "path": "outline/dao-tri.svg"
+  },
+  {
+    "id": "vung-tau",
+    "name": "Vũng Tàu",
+    "style": "outline",
+    "path": "outline/vung-tau.svg"
+  },
+  {
+    "id": "dong-nai",
+    "name": "Đồng Nai",
+    "style": "outline",
+    "path": "outline/dong-nai.svg"
+  },
+  {
+    "id": "datinguth",
+    "name": "DatingUTH",
+    "style": "duotone",
+    "path": "duotone/datinguth.svg"
+  },
+  {
+    "id": "discovery",
+    "name": "Khám phá",
+    "style": "duotone",
+    "path": "duotone/discovery.svg"
+  },
+  {
+    "id": "campus",
+    "name": "Campus World",
+    "style": "duotone",
+    "path": "duotone/campus.svg"
+  },
+  {
+    "id": "like",
+    "name": "Thích",
+    "style": "duotone",
+    "path": "duotone/like.svg"
+  },
+  {
+    "id": "pass",
+    "name": "Bỏ qua",
+    "style": "duotone",
+    "path": "duotone/pass.svg"
+  },
+  {
+    "id": "match",
+    "name": "Ghép đôi",
+    "style": "duotone",
+    "path": "duotone/match.svg"
+  },
+  {
+    "id": "inbox",
+    "name": "Hộp thư",
+    "style": "duotone",
+    "path": "duotone/inbox.svg"
+  },
+  {
+    "id": "chat",
+    "name": "Trò chuyện",
+    "style": "duotone",
+    "path": "duotone/chat.svg"
+  },
+  {
+    "id": "profile",
+    "name": "Hồ sơ",
+    "style": "duotone",
+    "path": "duotone/profile.svg"
+  },
+  {
+    "id": "ai",
+    "name": "Gợi ý AI",
+    "style": "duotone",
+    "path": "duotone/ai.svg"
+  },
+  {
+    "id": "interests",
+    "name": "Sở thích",
+    "style": "duotone",
+    "path": "duotone/interests.svg"
+  },
+  {
+    "id": "select-campus",
+    "name": "Chọn cơ sở",
+    "style": "duotone",
+    "path": "duotone/select-campus.svg"
+  },
+  {
+    "id": "notifications",
+    "name": "Thông báo",
+    "style": "duotone",
+    "path": "duotone/notifications.svg"
+  },
+  {
+    "id": "privacy",
+    "name": "Riêng tư",
+    "style": "duotone",
+    "path": "duotone/privacy.svg"
+  },
+  {
+    "id": "security",
+    "name": "Bảo mật",
+    "style": "duotone",
+    "path": "duotone/security.svg"
+  },
+  {
+    "id": "settings",
+    "name": "Cài đặt",
+    "style": "duotone",
+    "path": "duotone/settings.svg"
+  },
+  {
+    "id": "block",
+    "name": "Chặn",
+    "style": "duotone",
+    "path": "duotone/block.svg"
+  },
+  {
+    "id": "report",
+    "name": "Báo cáo",
+    "style": "duotone",
+    "path": "duotone/report.svg"
+  },
+  {
+    "id": "appeal",
+    "name": "Khiếu nại",
+    "style": "duotone",
+    "path": "duotone/appeal.svg"
+  },
+  {
+    "id": "auth",
+    "name": "Xác thực",
+    "style": "duotone",
+    "path": "duotone/auth.svg"
+  },
+  {
+    "id": "eligibility",
+    "name": "Tư cách sinh viên",
+    "style": "duotone",
+    "path": "duotone/eligibility.svg"
+  },
+  {
+    "id": "empty",
+    "name": "Chưa có kết nối",
+    "style": "duotone",
+    "path": "duotone/empty.svg"
+  },
+  {
+    "id": "loading",
+    "name": "Đang tải",
+    "style": "duotone",
+    "path": "duotone/loading.svg"
+  },
+  {
+    "id": "vo-oanh",
+    "name": "Võ Oanh",
+    "style": "duotone",
+    "path": "duotone/vo-oanh.svg"
+  },
+  {
+    "id": "an-khanh",
+    "name": "An Khánh",
+    "style": "duotone",
+    "path": "duotone/an-khanh.svg"
+  },
+  {
+    "id": "to-ky",
+    "name": "Tô Ký",
+    "style": "duotone",
+    "path": "duotone/to-ky.svg"
+  },
+  {
+    "id": "dao-tri",
+    "name": "Đào Trí",
+    "style": "duotone",
+    "path": "duotone/dao-tri.svg"
+  },
+  {
+    "id": "vung-tau",
+    "name": "Vũng Tàu",
+    "style": "duotone",
+    "path": "duotone/vung-tau.svg"
+  },
+  {
+    "id": "dong-nai",
+    "name": "Đồng Nai",
+    "style": "duotone",
+    "path": "duotone/dong-nai.svg"
+  },
+  {
+    "id": "datinguth",
+    "name": "DatingUTH",
+    "style": "geometric",
+    "path": "geometric/datinguth.svg"
+  },
+  {
+    "id": "discovery",
+    "name": "Khám phá",
+    "style": "geometric",
+    "path": "geometric/discovery.svg"
+  },
+  {
+    "id": "campus",
+    "name": "Campus World",
+    "style": "geometric",
+    "path": "geometric/campus.svg"
+  },
+  {
+    "id": "like",
+    "name": "Thích",
+    "style": "geometric",
+    "path": "geometric/like.svg"
+  },
+  {
+    "id": "pass",
+    "name": "Bỏ qua",
+    "style": "geometric",
+    "path": "geometric/pass.svg"
+  },
+  {
+    "id": "match",
+    "name": "Ghép đôi",
+    "style": "geometric",
+    "path": "geometric/match.svg"
+  },
+  {
+    "id": "inbox",
+    "name": "Hộp thư",
+    "style": "geometric",
+    "path": "geometric/inbox.svg"
+  },
+  {
+    "id": "chat",
+    "name": "Trò chuyện",
+    "style": "geometric",
+    "path": "geometric/chat.svg"
+  },
+  {
+    "id": "profile",
+    "name": "Hồ sơ",
+    "style": "geometric",
+    "path": "geometric/profile.svg"
+  },
+  {
+    "id": "ai",
+    "name": "Gợi ý AI",
+    "style": "geometric",
+    "path": "geometric/ai.svg"
+  },
+  {
+    "id": "interests",
+    "name": "Sở thích",
+    "style": "geometric",
+    "path": "geometric/interests.svg"
+  },
+  {
+    "id": "select-campus",
+    "name": "Chọn cơ sở",
+    "style": "geometric",
+    "path": "geometric/select-campus.svg"
+  },
+  {
+    "id": "notifications",
+    "name": "Thông báo",
+    "style": "geometric",
+    "path": "geometric/notifications.svg"
+  },
+  {
+    "id": "privacy",
+    "name": "Riêng tư",
+    "style": "geometric",
+    "path": "geometric/privacy.svg"
+  },
+  {
+    "id": "security",
+    "name": "Bảo mật",
+    "style": "geometric",
+    "path": "geometric/security.svg"
+  },
+  {
+    "id": "settings",
+    "name": "Cài đặt",
+    "style": "geometric",
+    "path": "geometric/settings.svg"
+  },
+  {
+    "id": "block",
+    "name": "Chặn",
+    "style": "geometric",
+    "path": "geometric/block.svg"
+  },
+  {
+    "id": "report",
+    "name": "Báo cáo",
+    "style": "geometric",
+    "path": "geometric/report.svg"
+  },
+  {
+    "id": "appeal",
+    "name": "Khiếu nại",
+    "style": "geometric",
+    "path": "geometric/appeal.svg"
+  },
+  {
+    "id": "auth",
+    "name": "Xác thực",
+    "style": "geometric",
+    "path": "geometric/auth.svg"
+  },
+  {
+    "id": "eligibility",
+    "name": "Tư cách sinh viên",
+    "style": "geometric",
+    "path": "geometric/eligibility.svg"
+  },
+  {
+    "id": "empty",
+    "name": "Chưa có kết nối",
+    "style": "geometric",
+    "path": "geometric/empty.svg"
+  },
+  {
+    "id": "loading",
+    "name": "Đang tải",
+    "style": "geometric",
+    "path": "geometric/loading.svg"
+  },
+  {
+    "id": "vo-oanh",
+    "name": "Võ Oanh",
+    "style": "geometric",
+    "path": "geometric/vo-oanh.svg"
+  },
+  {
+    "id": "an-khanh",
+    "name": "An Khánh",
+    "style": "geometric",
+    "path": "geometric/an-khanh.svg"
+  },
+  {
+    "id": "to-ky",
+    "name": "Tô Ký",
+    "style": "geometric",
+    "path": "geometric/to-ky.svg"
+  },
+  {
+    "id": "dao-tri",
+    "name": "Đào Trí",
+    "style": "geometric",
+    "path": "geometric/dao-tri.svg"
+  },
+  {
+    "id": "vung-tau",
+    "name": "Vũng Tàu",
+    "style": "geometric",
+    "path": "geometric/vung-tau.svg"
+  },
+  {
+    "id": "dong-nai",
+    "name": "Đồng Nai",
+    "style": "geometric",
+    "path": "geometric/dong-nai.svg"
+  }
+]

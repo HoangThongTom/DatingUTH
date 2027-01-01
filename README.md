@@ -242,6 +242,8 @@ Nghiên cứu → Bảng tham chiếu kiến trúc → Định hướng mỹ thu
 
 Ưu tiên PNG/WebP trong suốt, SVG khi có đồ họa vectơ thực sự và lớp chuyển động độc lập. Chỉ tạo tài sản đồ họa chính thức sau khi xác minh tham chiếu, quyền sử dụng và duyệt phong cách.
 
+[Nghiên cứu nhận diện và biểu tượng DatingUTH](docs/design/uth-identity/README.md) so sánh bốn phương án A/B/C/D trên bảy màn hình. Các bản mẫu đang chờ duyệt.
+
 **Chưa có tài sản đồ họa kiến trúc chính thức.** Ảnh nghiên cứu được giữ nội bộ; không đưa ảnh chưa rõ quyền sử dụng lên kho mã. Xem [Bộ dữ liệu cơ sở V1.0 RC](docs/research/CAMPUS_DATASET_V1_RC.md) và [Đề bài nghiên cứu Campus World](docs/design/CAMPUS_WORLD_RESEARCH_PROMPT.md).
 
 ---
