@@ -1,61 +1,65 @@
-# UTH Campus Architectural Dataset — V1.0 Release Candidate
+# Bộ dữ liệu kiến trúc cơ sở UTH — Bản ứng viên V1.0 RC
 
-> Status: **Internal research RC / conditionally ready for Art Direction**. This document is a public-facing summary reconstructed from the Phase 01 consolidation report dated 29 December 2026, not a publication of the underlying dataset or an independent audit of its files. DatingUTH is an independent student project, not an official UTH service.
+> **Nghiên cứu nội bộ, đủ điều kiện chuyển sang định hướng mỹ thuật với một số giới hạn.** Bản tóm tắt công khai dựa trên báo cáo tổng hợp giai đoạn 01 ngày 29/12/2026. Bộ dữ liệu gốc vẫn được giữ riêng và chưa được kiểm toán độc lập. DatingUTH là dự án sinh viên độc lập, không phải dịch vụ chính thức của UTH.
 
-## Scope and research outcome
+## Phạm vi và kết quả nghiên cứu
 
-The goal is an Illustrated Campus Diorama: recognizable, animated architectural illustrations, not a digital twin or a survey-grade map. Six research locations have been documented. The consolidation report records six reference boards approved for concept work with limitations, 25 reference records (including excluded or restricted evidence), 72 sampled colors, 93 files, and an internal ZIP of 74.4 MiB. No production asset has been created.
+Mục tiêu là minh họa các tiểu cảnh cơ sở dễ nhận ra và có chuyển động, không dùng thay bản sao số hay bản đồ đo đạc. Đã lập hồ sơ sáu địa điểm. Báo cáo tổng hợp ghi nhận sáu bảng tham chiếu được phép dùng có giới hạn khi lên ý tưởng, 25 hồ sơ tư liệu (gồm cả tư liệu bị loại hoặc bị hạn chế), 72 mẫu màu, 93 tệp và gói ZIP nội bộ 74,4 MB. Chưa tạo tài sản đồ họa để phát hành.
 
-| Campus ID | Display name | Main landmark | Optional secondary / background | Restrictions |
-| --- | --- | --- | --- | --- |
-| UTH-CS01 | Võ Oanh | Tòa A: triangular pediment, four columns, red louvers, blue roof | Tòa D and clock tower | Do not mix architectural periods; gate condition unverified |
-| UTH-CS02 | An Khánh | Dormitory: horizontal corridors, orange panels, low triangular entrance | Landmark 81 as optional external background, identification not independently confirmed | Gate and separate lecture building unresolved; do not imply tower belongs to UTH |
-| UTH-CS03 | Tô Ký | Blue-column and white-corridor courtyard | None required | Limited courtyard view; do not claim verified U-shaped footprint or attach dormitory/workshop exteriors without evidence |
-| UTH-CS04 | Đào Trí | Cream-and-peach lecture building | Nhà Bè river and pier, optional | August 2026 handover reference; post-handover condition and vessel ownership unverified |
-| UTH-CS05 | Vũng Tàu | Training center: horizontal louvers and right-hand blue bay | None required | Limited front view; address 17/17A discrepancy; no invented roof, sides or coastal scenery |
-| UTH-CS06 | Đồng Nai | Central arched entrance and two red-roof wings | Football field; historical gate optional | Campus identity partially verified; organizational relationship and legal branch status unresolved |
+| Mã cơ sở | Tên hiển thị | Công trình chính | Công trình phụ hoặc hậu cảnh tùy chọn | Giới hạn |
+|---|---|---|---|---|
+| UTH-CS01 | Võ Oanh | Tòa A có đầu hồi tam giác, bốn cột, lam đỏ và mái xanh | Tòa D và tháp đồng hồ | Không trộn các thời kỳ kiến trúc. Chưa xác minh hiện trạng cổng |
+| UTH-CS02 | An Khánh | Ký túc xá có hành lang ngang, ô cam và sảnh tam giác thấp | Landmark 81 có thể làm nền ngoài trường, chưa đối chiếu độc lập | Chưa rõ cổng và khối giảng đường riêng. Không gán tòa tháp cho UTH |
+| UTH-CS03 | Tô Ký | Sân với cột xanh và hành lang trắng | Không bắt buộc | Góc nhìn hạn chế. Không khẳng định mặt bằng chữ U hay thêm mặt ngoài ký túc xá, xưởng khi thiếu bằng chứng |
+| UTH-CS04 | Đào Trí | Giảng đường màu kem và đào | Sông Nhà Bè và bến | Tư liệu bàn giao tháng 8/2026. Chưa xác minh hiện trạng sau bàn giao hoặc quyền sở hữu tàu |
+| UTH-CS05 | Vũng Tàu | Trung tâm đào tạo có lam ngang và khoang xanh bên phải | Không bắt buộc | Chỉ có góc chính diện hạn chế. Địa chỉ 17 và 17A chưa thống nhất. Không tự thêm mái, mặt bên hay cảnh biển |
+| UTH-CS06 | Đồng Nai | Sảnh vòm giữa và hai cánh mái đỏ | Sân bóng, có thể thêm cổng theo tư liệu lịch sử | Mới xác minh một phần. Chưa rõ quan hệ tổ chức và tư cách pháp lý của phân hiệu |
 
-Names and IDs are project conventions unless explicitly supported by the source. No seventh campus is inferred.
+Tên và mã là quy ước dự án trừ khi nguồn xác nhận trực tiếp. Không suy ra cơ sở thứ bảy.
 
-## Evidence and palette inventory
+## Thống kê tư liệu và mẫu màu
 
-| Campus | Reference records | Color samples |
-| --- | ---: | ---: |
+| Cơ sở | Hồ sơ tham chiếu | Mẫu màu |
+|---|---:|---:|
 | Võ Oanh | 7 | 17 |
 | An Khánh | 3 | 10 |
 | Tô Ký | 4 | 11 |
 | Đào Trí | 6 | 11 |
 | Vũng Tàu | 2 | 10 |
 | Đồng Nai | 3 | 13 |
-| Total | 25 | 72 |
+| Tổng | 25 | 72 |
 
-The report identifies 16 records as at least partly eligible for concept reference and 9 as comparison-only or excluded. This is a research eligibility classification, not a copyright license. DT-REF-006 must not be used for building geometry. Architectural samples are RGB medians of selected image regions, not certified paint colors or an approved artistic palette.
+Theo báo cáo, 16 hồ sơ có thể dùng ít nhất một phần làm tham chiếu ý tưởng. Chín hồ sơ chỉ để đối chiếu hoặc bị loại. Việc phân loại phục vụ nghiên cứu không cấp quyền sử dụng tác phẩm. Không dùng DT-REF-006 để dựng hình công trình. Màu kiến trúc là trung vị RGB của các vùng ảnh chọn mẫu, chưa được xác nhận là màu sơn thật hoặc bảng màu mỹ thuật đã duyệt.
 
-## Internal validation (reported, not independently rerun)
+## Kiểm tra nội bộ theo báo cáo, chưa chạy lại độc lập
 
-The consolidation report states PASS for unique IDs, foreign keys, counts, HEX/RGB consistency, 72/72 color replays, six POIs consistent across CSV/JSON/GeoJSON, SHA-256 checks of 25 image records, relative paths, retained uncertainty flags, ZIP CRC and 93-file inventory. Five original sampling scripts were retained; a replay script was used for Võ Oanh where its original standalone script was unavailable. The dashboard has undergone structural checks only; browser visual QA, filter interaction, responsive layout and dark mode remain untested in the consolidation run. These results do not independently verify the accuracy of architecture, GPS points, dates, permissions or source interpretation.
+Báo cáo tổng hợp ghi nhận các kiểm tra đạt yêu cầu về mã duy nhất, khóa ngoại, số lượng, tính nhất quán HEX/RGB, tái lập 72/72 mẫu màu, sáu điểm địa lý thống nhất giữa CSV/JSON/GeoJSON, SHA-256 của 25 hồ sơ ảnh, đường dẫn tương đối, cờ đánh dấu thông tin chưa chắc chắn, CRC của ZIP và danh mục 93 tệp.
 
-## Internal deliverables (not included in this repository)
+Đã giữ năm tập lệnh lấy mẫu gốc. Riêng Võ Oanh dùng tập lệnh tái lập vì thiếu tập lệnh độc lập ban đầu. Bảng điều khiển mới được kiểm tra cấu trúc. Đợt tổng hợp chưa kiểm tra giao diện trên trình duyệt, tương tác bộ lọc, bố cục thích ứng và chế độ tối. Các kết quả này chưa xác nhận độc lập độ chính xác của kiến trúc, điểm GPS, ngày tháng, quyền sử dụng hoặc cách diễn giải nguồn.
 
-- Dataset Card, README, CHANGELOG, FILES and public manifest.
-- Campus CSV/JSON/GeoJSON; evidence, palette, landmark, design-constraint and copyright registries.
-- Six campus research folders, reference boards, private references, sampling scripts and validation script.
-- Research dashboard, final research report, QA report and internal ZIP.
+## Tài liệu bàn giao nội bộ, không kèm trong kho mã
 
-The original 93 files are on the research agent's local workspace; this document does not claim that they were uploaded. Preserve the original data and backup before cleanup.
+- Phiếu mô tả dữ liệu, README, CHANGELOG, FILES và danh mục dự kiến công bố.
+- Dữ liệu cơ sở CSV/JSON/GeoJSON, sổ tư liệu, bảng màu, công trình tiêu biểu, ràng buộc thiết kế và bản quyền.
+- Sáu thư mục nghiên cứu, bảng tham chiếu, tư liệu riêng, tập lệnh lấy mẫu và kiểm tra.
+- Bảng điều khiển nghiên cứu, báo cáo cuối, báo cáo kiểm tra chất lượng và gói ZIP nội bộ.
 
-## Data governance and publication
+93 tệp gốc nằm trong thư mục làm việc cục bộ của tác nhân nghiên cứu. Chưa xác nhận đã tải lên. Giữ dữ liệu gốc và sao lưu trước khi dọn dẹp.
 
-The internal dataset is **NOT APPROVED FOR PUBLIC RELEASE**. No reference photograph has confirmed publication permission. Do not commit source images, embedded-image HTML, Google Maps previews, internal ZIPs, private paths, personal data, or GIS/source metadata pending terms review. Review the actual files against the proposed public manifest before any further upload. Concept work must respect applicable image and platform terms; research eligibility is not authorization to redistribute or transform an image. Review UTH name/branding and any third-party rights before release.
+## Quản lý dữ liệu và công bố
 
-## Public research starting points
+**Chưa phê duyệt công bố bộ dữ liệu nội bộ.** Chưa có ảnh tham chiếu nào được xác nhận quyền công bố. Trong khi chờ rà soát điều khoản, không đưa lên Git ảnh nguồn, HTML nhúng ảnh, bản xem trước Google Maps, ZIP nội bộ, đường dẫn riêng, dữ liệu cá nhân hoặc siêu dữ liệu GIS và nguồn. Đối chiếu tệp thực tế với danh mục dự kiến công bố trước khi tải thêm.
 
-- [UTH facilities](https://ut.edu.vn/articles/co-so-vat-chat-17.html)
-- [UTH quality management facilities](https://qm.ut.edu.vn/co-so-vat-chat/)
-- [UTH admissions](https://tuyensinh.ut.edu.vn/)
+Khi lên ý tưởng phải tuân thủ điều khoản về ảnh và nền tảng. Quyền nghiên cứu không đồng nghĩa với quyền phân phối lại hoặc biến đổi ảnh. Rà soát tên và thương hiệu UTH cùng quyền của bên thứ ba trước khi phát hành.
 
-These links are starting points recorded in the research reports, not an independent source verification in this commit.
+## Nguồn công khai để bắt đầu nghiên cứu
 
-## Next checkpoint
+- [Cơ sở vật chất UTH](https://ut.edu.vn/articles/co-so-vat-chat-17.html)
+- [Cơ sở vật chất theo đơn vị quản lý chất lượng UTH](https://qm.ut.edu.vn/co-so-vat-chat/)
+- [Tuyển sinh UTH](https://tuyensinh.ut.edu.vn/)
 
-Phase 01 research consolidation is reported complete; concept readiness is conditional. Phase 02 is not started. Compare art directions using the same reference-backed campus and consistent framing; do not select an art direction automatically. Dashboard visual QA remains a separate backlog item. Official asset production, source code and public dataset release remain unapproved.
+Đây là các đầu mối trong báo cáo nghiên cứu, chưa được kiểm chứng độc lập ở lần ghi nhận này.
+
+## Mốc tiếp theo tại thời điểm tổng hợp
+
+Theo báo cáo, đã hoàn tất tổng hợp nghiên cứu giai đoạn 01 và có thể lên ý tưởng với điều kiện kèm theo. Khi đó giai đoạn 02 chưa bắt đầu. So sánh các hướng mỹ thuật trên cùng cơ sở có tư liệu và cùng khung hình. Không tự chọn hướng. Kiểm tra giao diện bảng điều khiển vẫn là việc riêng cần thực hiện. Sản xuất tài sản chính thức, viết mã nguồn và công bố dữ liệu vẫn chưa được duyệt.

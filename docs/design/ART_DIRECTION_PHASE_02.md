@@ -1,93 +1,93 @@
-# UTH Campus World — Phase 02 Art Direction
+# UTH Campus World — Giai đoạn 02 · Định hướng mỹ thuật
 
-**Status:** COMPLETED — CONDITIONAL APPROVAL  
-**Checkpoint:** Concept Gate 01 — READY FOR REVIEW (production not approved)  
-**Updated:** 2026-12-29
+**Trạng thái** — Hoàn thành, phê duyệt có điều kiện
+**Mốc tiếp theo** — Vòng duyệt ý tưởng 01 đã sẵn sàng để xem xét, chưa duyệt sản xuất
+**Cập nhật** — 29/12/2026
 
-This public-facing summary records the approved design direction reported in the project handoff. It is not the full internal Art Direction Bible, a final production specification, or an asset release. Campus World phases are separate from the overall DatingUTH product roadmap.
+Bản tóm tắt công khai ghi nhận định hướng được duyệt theo biên bản bàn giao tại thời điểm trên. Cẩm nang mỹ thuật nội bộ, đặc tả sản xuất cuối cùng và bộ tài sản đồ họa không nằm trong bản này. Các giai đoạn Campus World tách biệt với lộ trình tổng thể DatingUTH.
 
-## Decision register
+## Danh mục quyết định
 
-All 17 art direction decisions have been confirmed; creative weights are qualitative priorities, not measured technical budgets.
+Chủ dự án đã xác nhận cả 17 quyết định. Các tỷ trọng thể hiện ưu tiên sáng tạo định tính, không quy định ngân sách kỹ thuật.
 
-| ID | Topic | Confirmed direction |
+| Mã | Chủ đề | Định hướng đã xác nhận |
 |---|---|---|
-| AD-01 | Art style | Cozy Isometric Anime World — mature, premium cozy 2.5D |
-| AD-02 | Architectural stylization | 60% Stylized Miniature / 40% Semi-Realistic Anime |
-| AD-03 | Camera | Adaptive Soft Axonometric; evidence-dependent views, no 360° rotation |
-| AD-04 | Proportions | Adaptive Balanced Miniature; preserve architectural identity |
-| AD-05 | Line art | Adaptive Soft Colored Outlines |
-| AD-06 | Palette | Adaptive Cinematic Cozy Palette, grounded in architectural color references |
-| AD-07 | Materials | Adaptive Painterly Materials — 60% soft gradient, 30% hand-painted, 10% clean flat |
-| AD-08 | Lighting | Adaptive Cinematic Lighting — 50% directional, 30% cinematic, 15% ambient, 5% atmospheric |
-| AD-09 | Landscape | Adaptive Cozy Anime Landscape — 55% natural, 25% romantic, 15% minimal, 5% detailed |
-| AD-10 | Characters | Adaptive Cozy Ambient Characters — 65% anime miniature, 30% silhouette, 5% semi-realistic detail; fictional adults only |
-| AD-11 | Day/night | Adaptive Hybrid Day/Night Cycle; Auto Vietnam Time, six artistic states, manual override |
-| AD-12 | Weather | Adaptive Artistic Weather; four MVP states; research weights 30% clear, 40% partly cloudy, 15% overcast, 15% light rain |
-| AD-13 | Motion | Adaptive Cinematic Ambient Motion — 65% natural, 25% cinematic, 10% rest |
-| AD-14 | Seasonal themes | Adaptive Vietnamese Seasonal Themes — 55% evergreen, 20% tropical, 15% cultural, 10% romantic; evergreen MVP |
-| AD-15 | Map composition | Adaptive Connected Campus Dioramas — 50% independent, 25% continuity, 15% geographic inspiration, 10% unified atmosphere |
-| AD-16 | Interaction | Adaptive Cinematic Campus Interaction — 55% explorative, 25% cinematic, 15% minimal, 5% microinteractions |
-| AD-17 | Mobile optimization | Adaptive Progressive Mobile Experience — 50% balanced, 30% progressive, 15% performance, 5% maximum quality |
+| AD-01 | Phong cách | Thế giới anime thu nhỏ theo góc nhìn trục đo, 2.5D ấm áp, trưởng thành và cao cấp |
+| AD-02 | Cách điệu kiến trúc | 60% mô hình thu nhỏ cách điệu, 40% anime bán hiện thực |
+| AD-03 | Góc nhìn | Phép chiếu trục đo mềm mại, thích ứng với tư liệu hiện có, không xoay 360° |
+| AD-04 | Tỷ lệ | Thu nhỏ cân đối theo từng công trình, giữ bản sắc kiến trúc |
+| AD-05 | Nét vẽ | Viền màu mềm mại tùy ngữ cảnh |
+| AD-06 | Bảng màu | Ấm áp, mang chất điện ảnh, điều chỉnh dựa trên màu kiến trúc tham khảo |
+| AD-07 | Vật liệu | Phối chất liệu hội họa linh hoạt, 60% chuyển sắc mềm, 30% vẽ tay, 10% màu phẳng |
+| AD-08 | Ánh sáng | Chiếu sáng điện ảnh thích ứng, 50% định hướng, 30% điện ảnh, 15% môi trường, 5% khí quyển |
+| AD-09 | Cảnh quan | Anime ấm áp, linh hoạt, 55% tự nhiên, 25% lãng mạn, 15% tối giản, 5% chi tiết |
+| AD-10 | Nhân vật nền | Chỉ dùng người lớn hư cấu, 65% anime thu nhỏ, 30% bóng dáng, 5% chi tiết bán hiện thực |
+| AD-11 | Ngày và đêm | Chu kỳ kết hợp sáu trạng thái mỹ thuật, tự động theo giờ Việt Nam và cho phép chọn thủ công |
+| AD-12 | Thời tiết | Bốn trạng thái nghệ thuật thích ứng cho MVP. Tỷ trọng nghiên cứu gồm 30% trời quang, 40% có mây rải rác, 15% âm u, 15% mưa nhẹ |
+| AD-13 | Chuyển động | Chuyển động môi trường thích ứng, 65% tự nhiên, 25% điện ảnh, 10% khoảng lặng |
+| AD-14 | Chủ đề theo mùa | Phù hợp Việt Nam, 55% quanh năm, 20% nhiệt đới, 15% văn hóa, 10% lãng mạn. MVP dùng chủ đề quanh năm |
+| AD-15 | Bố cục bản đồ | Các mô hình cơ sở liên kết linh hoạt, 50% độc lập, 25% liên tục, 15% lấy cảm hứng địa lý, 10% không khí thống nhất |
+| AD-16 | Tương tác | Trải nghiệm cơ sở thích ứng, 55% khám phá, 25% điện ảnh, 15% tối giản, 5% tương tác nhỏ |
+| AD-17 | Tối ưu di động | Thích ứng theo khả năng thiết bị, 50% cân bằng, 30% tăng dần, 15% hiệu năng, 5% chất lượng tối đa |
 
-## Visual identity and experience
+## Nhận diện và trải nghiệm
 
-- Signature visual: Golden Hour + Partly Cloudy.
-- Romantic reference: Night + Light Rain.
-- Architectural reference: Afternoon + Clear Sky.
-- Six independent soft-base dioramas in a cohesive illustrated world, not a geographic map or digital twin.
-- Staggered mobile and desktop layouts, world overview, pan/zoom, campus focus, information card and explicit Explore Campus action.
-- Independent time, artistic weather, theme, visual quality and motion controls. Default evergreen; visual quality Auto with Balanced as the artistic reference.
-- Campus List, keyboard navigation, screen reader support and reduced-motion/static alternatives are requirements, not verified implementation.
-- Progressive loading: essential interface/list → overview → normal detail → focus detail → optional effects.
-- No live student location, GPS, online presence, identifiable NPCs or automatic profile visibility. Discovery is separate and must respect eligibility, consent and blocking. Dating mode requires an 18+ safety design; university email alone does not establish age or current enrollment.
+- Hình ảnh đặc trưng là giờ vàng với mây rải rác.
+- Cảnh lãng mạn tham chiếu là ban đêm có mưa nhẹ.
+- Cảnh đối chiếu kiến trúc là buổi chiều trời quang.
+- Sáu mô hình tiểu cảnh độc lập trên nền mềm cùng thuộc một thế giới minh họa. Không dùng thay bản đồ địa lý hoặc bản sao số.
+- Bố trí so le trên di động và máy tính. Có toàn cảnh, di chuyển, thu phóng, tập trung vào cơ sở, thẻ thông tin và nút khám phá cơ sở riêng.
+- Điều khiển riêng thời gian, thời tiết nghệ thuật, chủ đề, chất lượng hình ảnh và chuyển động. Mặc định dùng chủ đề quanh năm và tự động chọn chất lượng. Mức cân bằng là mốc tham chiếu mỹ thuật.
+- Danh sách cơ sở, bàn phím, trình đọc màn hình, chế độ giảm chuyển động và cảnh tĩnh là yêu cầu thiết kế, chưa xác minh triển khai.
+- Tải dần theo thứ tự giao diện và danh sách thiết yếu → tổng quan → chi tiết thường → chi tiết khi tập trung → hiệu ứng tùy chọn.
+- Không hiển thị vị trí trực tiếp, GPS, trạng thái trực tuyến hoặc nhân vật nền có thể nhận dạng. Không tự công khai hồ sơ. Khám phá là chức năng riêng, phải tôn trọng điều kiện tham gia, sự đồng ý và thao tác chặn. Chế độ hẹn hò yêu cầu thiết kế an toàn cho người từ đủ 18 tuổi. Email trường không đủ chứng minh tuổi hoặc tình trạng theo học.
 
-## Evidence and governance
+## Bằng chứng và quản lý
 
-Phase 01 dataset remains an internal V1.0 RC. Reported totals: 6 campuses, 25 reference records (16 conditional research references, 9 excluded/comparison-only), 93 files, 72 reproducible color samples (49 architectural, 21 environmental, 2 adjacent). No image publication permissions confirmed (0/25). The two adjacent samples must not be attributed to Building D.
+Bộ dữ liệu giai đoạn 01 vẫn là bản ứng viên nội bộ V1.0 RC. Theo báo cáo, sáu cơ sở có 25 hồ sơ tham chiếu (16 hồ sơ nghiên cứu có điều kiện, 9 hồ sơ bị loại hoặc chỉ để đối chiếu), 93 tệp và 72 mẫu màu có thể tái lập (49 kiến trúc, 21 môi trường, 2 vùng lân cận). Chưa xác nhận quyền công bố ảnh nào (0/25). Không gán hai mẫu màu lân cận cho tòa D.
 
-The agent reported 25/25 reference hashes, 93/93 ZIP-to-local file matches and 72/72 color replays during final review. The internal Bible draft contains 20 chapters, 8 appendices and six campus profiles. The agent reported passing Markdown/HTML content parity, navigation, search, light/dark and headless Edge layout checks at desktop and mobile viewport sizes. These are reported document checks, not independent verification or a device benchmark. Physical device, browser accessibility, Phase 01 dashboard visual QA and source-use permissions remain pending.
+Báo cáo rà soát cuối ghi nhận đã kiểm tra mã băm của 25/25 tư liệu, đối chiếu khớp 93/93 tệp giữa gói ZIP và bản cục bộ, tái lập 72/72 mẫu màu. Dự thảo cẩm nang nội bộ gồm 20 chương, 8 phụ lục và sáu hồ sơ cơ sở. Báo cáo ghi nhận đạt các kiểm tra về tính nhất quán nội dung Markdown/HTML, điều hướng, tìm kiếm, chế độ sáng tối và bố cục trên Edge chạy không giao diện ở kích thước máy tính và điện thoại. Các kết quả này chỉ áp dụng cho tài liệu, chưa được kiểm chứng độc lập hoặc đo hiệu năng thiết bị. Còn phải kiểm tra thiết bị thật, khả năng tiếp cận trên trình duyệt, giao diện bảng điều khiển giai đoạn 01 và quyền sử dụng nguồn.
 
-| Item | Status |
+| Hạng mục | Trạng thái |
 |---|---|
-| AD-01–AD-17 | CONFIRMED (17/17) |
-| Final Art Direction Review | APPROVED |
-| Art Direction Bible v1.0 | CONDITIONALLY APPROVED |
-| Campus World Phase 02 | COMPLETED — CONDITIONAL APPROVAL |
-| Handoff and next-session instructions | Prepared internally |
-| Concept Gate 01 | READY FOR REVIEW / PENDING APPROVAL |
-| Design System | UNLOCKED |
-| Concept and asset production | NOT APPROVED |
-| Phase 03 | NOT STARTED |
-| Public release of source images, assets or application | NOT APPROVED |
+| AD-01–AD-17 | Đã xác nhận 17/17 |
+| Rà soát mỹ thuật cuối | Đã duyệt |
+| Cẩm nang mỹ thuật v1.0 | Duyệt có điều kiện |
+| Campus World giai đoạn 02 | Hoàn thành, duyệt có điều kiện |
+| Bàn giao và hướng dẫn phiên sau | Đã chuẩn bị nội bộ |
+| Vòng duyệt ý tưởng 01 | Sẵn sàng xem xét, chờ phê duyệt |
+| Hệ thống thiết kế | Chưa chốt |
+| Sản xuất bản ý tưởng và tài sản đồ họa | Chưa duyệt |
+| Giai đoạn 03 | Chưa bắt đầu |
+| Phát hành công khai ảnh nguồn, tài sản hoặc ứng dụng | Chưa duyệt |
 
-## Campus constraints
+## Giới hạn theo cơ sở
 
-| Campus | Protected identity / limitation |
+| Cơ sở | Đặc điểm phải giữ và giới hạn |
 |---|---|
-| Võ Oanh | Building A pediment, four round columns, red louvers, blue roof, broad steps; Building D remains a separate secondary landmark |
-| An Khánh | Dormitory corridor rhythm, orange panels, entrance; no assumed skyline or gate |
-| Tô Ký | Observed courtyard, blue columns, white corridors and stairs; no inferred U-shaped footprint |
-| Đào Trí | Cream/peach teaching block and observed environment; no invented dock layout or water relationship |
-| Vũng Tàu | Front-facing facade, horizontal louvers, blue bay; no speculative roof, sides or beach |
-| Đồng Nai | Central arch and red-roof wings; no unsupported legal branch status or building function |
+| Võ Oanh | Tòa A có đầu hồi, bốn cột tròn, lam đỏ, mái xanh và bậc thềm rộng. Tòa D là công trình phụ riêng |
+| An Khánh | Nhịp hành lang ký túc xá, ô cam và sảnh vào. Không suy đoán đường chân trời hay cổng |
+| Tô Ký | Sân quan sát được, cột xanh, hành lang trắng và cầu thang. Không suy ra mặt bằng chữ U |
+| Đào Trí | Khối giảng đường kem và đào cùng môi trường quan sát được. Không tự dựng bố cục bến hoặc vị trí so với mặt nước |
+| Vũng Tàu | Mặt chính, lam ngang, khoang xanh. Không suy đoán mái, mặt bên hoặc bãi biển |
+| Đồng Nai | Vòm giữa và hai cánh mái đỏ. Không suy diễn tư cách pháp lý phân hiệu hay chức năng tòa nhà |
 
-## Next checkpoint — VO-A Architectural Pilot
+## Mốc tiếp theo — Thử nghiệm kiến trúc VO-A
 
-Proposed first concept: VO-A-C01, Building A at Võ Oanh only. VO-REF-003 is primary research evidence, VO-REF-007 is limited to entrance comparison. Review the permissible use of each reference before production.
+Đề xuất đầu tiên VO-A-C01 chỉ gồm tòa A tại Võ Oanh. Dùng VO-REF-003 làm tư liệu nghiên cứu chính. VO-REF-007 chỉ dùng đối chiếu lối vào. Xét quyền sử dụng từng tư liệu trước khi sản xuất.
 
-- Golden Hour + Partly Cloudy, Evergreen, LOD 1 reference and Soft Diorama Base.
-- Preserve pediment, four round columns, red louvers, blue roof and broad steps.
-- No Building D, clock tower, unverified gate, characters, animation, UI or festival decorations in the first pilot. This does not remove Building D from the campus research record.
-- Approve source-use scope, camera and concept brief separately before creating any image.
-- Review architecture and art direction before additional variants; benchmark renderer and device performance before expanding production.
+- Giờ vàng, mây rải rác, chủ đề quanh năm, mức chi tiết tham chiếu LOD 1 và nền tiểu cảnh mềm.
+- Giữ đầu hồi, bốn cột tròn, lam đỏ, mái xanh và bậc thềm rộng.
+- Mẫu đầu chưa gồm tòa D, tháp đồng hồ, cổng chưa xác minh, nhân vật, chuyển động, giao diện hoặc trang trí lễ hội. Vẫn giữ tòa D trong hồ sơ nghiên cứu.
+- Duyệt riêng phạm vi sử dụng nguồn, góc nhìn và đề bài ý tưởng trước khi tạo ảnh.
+- Rà soát kiến trúc và mỹ thuật trước khi tạo biến thể. Đo hiệu năng kết xuất và thiết bị trước khi mở rộng sản xuất.
 
-Exact camera angles, palette HEX, animation timing, texture budgets, FPS and renderer remain research parameters. PWA, real weather, seasonal event packs and advanced visual quality are deferred or subject to validation. No source code or production assets are represented as complete.
+Góc nhìn chính xác, mã HEX, thời lượng chuyển động, ngân sách bộ nhớ bề mặt, số khung hình mỗi giây và bộ kết xuất vẫn đang nghiên cứu. PWA, thời tiết thực, gói sự kiện theo mùa và chất lượng hình ảnh nâng cao được hoãn hoặc cần xác minh. Chưa xác nhận hoàn thành mã nguồn hay tài sản sản xuất.
 
-## Related documents
+## Tài liệu liên quan
 
-- [Campus Dataset V1.0 RC](../research/CAMPUS_DATASET_V1_RC.md)
-- [Campus World Research Prompt](CAMPUS_WORLD_RESEARCH_PROMPT.md)
-- [Master Plan V1.2](../planning/MASTER_PLAN.md)
+- [Bộ dữ liệu cơ sở V1.0 RC](../research/CAMPUS_DATASET_V1_RC.md)
+- [Đề bài nghiên cứu Campus World](CAMPUS_WORLD_RESEARCH_PROMPT.md)
+- [Kế hoạch tổng thể V1.2](../planning/MASTER_PLAN.md)
 
-The internal Bible, source photographs, research archives, handoff files and local filesystem paths are intentionally not published here.
+Cẩm nang nội bộ, ảnh nguồn, kho nghiên cứu, tệp bàn giao và đường dẫn cục bộ được giữ riêng.
